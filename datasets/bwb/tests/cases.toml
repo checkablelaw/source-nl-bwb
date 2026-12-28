@@ -1,0 +1,250 @@
+[[cases]]
+title = "Overgangswet 196 in the earlier edition"
+work = "BWBR0002565"
+article = "196"
+as_of = "2022-04-26"
+outcome = "found"
+edition = "2022-01-01_0"
+text_sha256 = "c801fc54f10da95b98ce125ccf804f414f904c20f0f225c8ade0d6e77824d0fc"
+text_bytes = 6271
+start = 547208
+end = 553479
+status = "current"
+
+[[cases]]
+title = "Overgangswet 196a on its first day"
+work = "BWBR0002565"
+article = "196a"
+as_of = "2022-04-27"
+outcome = "found"
+edition = "2022-04-27_0"
+text_sha256 = "c1f8be6b5d8db68d6ae566deceaf69fcb8bee842b03db0bbb65c2f40dcdcb5fe"
+text_bytes = 2605
+start = 554371
+end = 556976
+status = "current"
+
+[[cases]]
+title = "Overgangswet 189b, not yet in force"
+work = "BWBR0002565"
+article = "189b"
+as_of = "2022-06-01"
+outcome = "found"
+edition = "2022-04-27_0"
+text_sha256 = "6371a09df4e8ee1bc31c0704e9170fc37680d15e6fdfc5fbaea220e90ba1a53e"
+text_bytes = 496
+start = 527570
+end = 528066
+status = "not_yet_in_force"
+
+[[cases]]
+title = "Book 6 230o(1)"
+work = "BWBR0005289"
+article = "230o"
+paragraph = "1"
+as_of = "2024-06-01"
+outcome = "found"
+edition = "2024-01-01_0"
+text_sha256 = "094cb553f17fba3861e230e7792a8eef2b45abcdfb708b36533a5372ac194fc0"
+text_bytes = 4875
+start = 1059081
+end = 1063956
+status = "current"
+
+[[cases]]
+title = "Book 6 230s(1)"
+work = "BWBR0005289"
+article = "230s"
+paragraph = "1"
+as_of = "2024-06-01"
+outcome = "found"
+edition = "2024-01-01_0"
+text_sha256 = "5f0c17811f0cd54594ed838e89b2feda4c07b820e98fe83322e0256d25c59ad6"
+text_bytes = 1101
+start = 1095415
+end = 1096516
+status = "current"
+
+[[cases]]
+title = "Book 6 113, repealed"
+work = "BWBR0005289"
+article = "113"
+as_of = "2024-01-01"
+outcome = "found"
+edition = "2024-01-01_0"
+text_sha256 = "d7031bd3d95ecc12ab244b5c06e059311464de4526b15d62e48e125b039864b1"
+text_bytes = 1745
+start = 330358
+end = 332103
+status = "repealed"
+
+[[cases]]
+title = "Book 7 18(2) in 2020"
+work = "BWBR0005290"
+article = "18"
+paragraph = "2"
+as_of = "2020-06-15"
+outcome = "found"
+edition = "2020-04-01_0"
+text_sha256 = "c0816584e02b78327b164ff8476ec91dbd2734ea5e069a98576f897598175733"
+text_bytes = 657
+start = 86092
+end = 86749
+status = "current"
+
+[[cases]]
+title = "Book 7 652(1) in 2020"
+work = "BWBR0005290"
+article = "652"
+paragraph = "1"
+as_of = "2020-06-01"
+outcome = "found"
+edition = "2020-04-01_0"
+text_sha256 = "e09fd398aba0cabe266c4926685ad26e13c08a3efa75e8584c2ff658b2804703"
+text_bytes = 447
+start = 2777386
+end = 2777833
+status = "current"
+
+[[cases]]
+title = "Book 7 18(2) the day before 18a arrives"
+work = "BWBR0005290"
+article = "18"
+paragraph = "2"
+as_of = "2022-04-26"
+outcome = "found"
+edition = "2022-01-01_0"
+text_sha256 = "c21c3c850d86e49b4de8fd0b3ac14674cfb1f529ced801e1568d7050cb8d9091"
+text_bytes = 657
+start = 86191
+end = 86848
+status = "current"
+
+[[cases]]
+title = "Book 7 652(1) on 2022-06-01"
+work = "BWBR0005290"
+article = "652"
+paragraph = "1"
+as_of = "2022-06-01"
+outcome = "found"
+edition = "2022-04-27_0"
+text_sha256 = "916d74e4e22114841156fa859e5f15ae692e7a6523b680b9539bf9e4a4fa4df3"
+text_bytes = 447
+start = 2954777
+end = 2955224
+status = "current"
+
+[[cases]]
+title = "Book 7 236a, not yet in force"
+work = "BWBR0005290"
+article = "236a"
+as_of = "2022-06-01"
+outcome = "found"
+edition = "2022-04-27_0"
+text_sha256 = "80e98a61a04c3ee38fe28042c56bf309bfeb1c379110fb84e227d3e6e134af27"
+text_bytes = 536
+start = 1166743
+end = 1167279
+status = "not_yet_in_force"
+
+[[cases]]
+title = "Book 7 46a, repealed"
+work = "BWBR0005290"
+article = "46a"
+as_of = "2022-06-01"
+outcome = "found"
+edition = "2022-04-27_0"
+text_sha256 = "cd99775c1859440d4f400a9245acb761abd684b461a76fb07fc89827944c2858"
+text_bytes = 1767
+start = 233326
+end = 235093
+status = "repealed"
+
+[[cases]]
+title = "Book 7 629(2) as first shown, edition _0"
+work = "BWBR0005290"
+article = "629"
+paragraph = "2"
+as_of = "2026-03-01"
+as_known_on = "2026-06-01"
+outcome = "found"
+edition = "2026-01-01_0"
+text_sha256 = "23d6a3df48033c99bca87dbd2054a80b5ee961c7594660640ce53c03c098f1cf"
+text_bytes = 1978
+start = 2877685
+end = 2879663
+status = "current"
+
+[[cases]]
+title = "Book 7 629(2) after the replacement, edition _1"
+work = "BWBR0005290"
+article = "629"
+paragraph = "2"
+as_of = "2026-03-01"
+outcome = "found"
+edition = "2026-01-01_1"
+text_sha256 = "b9dc39daa00f3cd6a77a44d9fbf45abb608547df0cafee78c68ff8d5972c6d18"
+text_bytes = 1978
+start = 2877808
+end = 2879786
+status = "current"
+
+[[cases]]
+title = "Awb 1:1 as first shown"
+work = "BWBR0005537"
+article = "1:1"
+as_of = "2012-03-01"
+as_known_on = "2012-02-01"
+outcome = "found"
+edition = "2012-01-20_0"
+text_sha256 = "c1cc27767fddea9e0d1820c1e3398c1440c609ec982ce5cb044a855e486d45c0"
+text_bytes = 9405
+start = 53684
+end = 63089
+status = "current"
+
+[[cases]]
+title = "Awb 1:1 after the replacement"
+work = "BWBR0005537"
+article = "1:1"
+as_of = "2012-03-01"
+outcome = "found"
+edition = "2012-01-20_1"
+text_sha256 = "ce510d62d0f2b6e5dd72576113910b3bf48c657f431780df4988c6fe365c4427"
+text_bytes = 9405
+start = 53730
+end = 63135
+status = "current"
+
+[[cases]]
+title = "Book 7 on a day whose edition isn't held"
+work = "BWBR0005290"
+article = "652"
+paragraph = "1"
+as_of = "2023-03-01"
+outcome = "edition_not_held"
+edition = "2023-02-18_0"
+
+[[cases]]
+title = "Book 7 before its coverage"
+work = "BWBR0005290"
+article = "652"
+paragraph = "1"
+as_of = "2019-01-01"
+outcome = "outside_coverage"
+
+[[cases]]
+title = "Book 6 230oa, which no index lists"
+work = "BWBR0005289"
+article = "230oa"
+as_of = "2024-01-01"
+outcome = "not_indexed"
+edition = "2024-01-01_0"
+
+[[cases]]
+title = "Book 6 230ob, which no index lists"
+work = "BWBR0005289"
+article = "230ob"
+as_of = "2024-01-01"
+outcome = "not_indexed"
+edition = "2024-01-01_0"

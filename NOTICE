@@ -1,0 +1,19 @@
+Checkable Law Source for the Dutch Basiswettenbestand (source-nl-bwb)
+Copyright 2026 The Checkable Law contributors
+Maintained by Steddle Group B.V.
+
+This repository describes one dataset, datasets/bwb. It holds no program and no publisher file. Building it with source-core gives a package of 27 files: source.json, ten unit indexes under editions/, the fourteen publisher files under inputs/, inputs/retrieval.toml and inputs/PROVENANCE.md.
+
+.github/ and the runnable examples in README.md are under the Apache License 2.0, in LICENSE. The rest of the text in README.md is under Creative Commons Attribution 4.0 International (CC BY 4.0), in LICENSE-CC-BY-4.0.txt. To credit it, write "source-nl-bwb documentation, The Checkable Law contributors, CC BY 4.0", link to the page and to https://creativecommons.org/licenses/by/4.0/, and say whether you changed the text.
+
+The package's source.json and its ten unit indexes are ours and are dedicated under CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/legalcode.
+
+This notice states no licence for Source.toml, Source.lock, CONTRIBUTORS.md, .gitattributes, .gitignore, the four files under datasets/bwb/ or the package's inputs/retrieval.toml and inputs/PROVENANCE.md.
+
+The publisher's files keep their own terms, and the licences above add no conditions to them. They are four work manifests and ten consolidated texts of the Basiswettenbestand (BWB): Burgerlijk Wetboek Boek 6 (BWBR0005289), Burgerlijk Wetboek Boek 7 (BWBR0005290), the Overgangswet nieuw Burgerlijk Wetboek (BWBR0002565) and the Algemene wet bestuursrecht (BWBR0005537). The package holds them byte for byte as served by https://repository.officiele-overheidspublicaties.nl/bwb/. The dataset page, https://data.overheid.nl/dataset/basis-wetten-bestand, names Logius (Rijk) as data owner and lists the dataset under CC-0 (1.0), checked 28 December 2026. Source.toml therefore states retain and redistribute as permitted for these fourteen files. It states attribution as unknown.
+
+Whoever passes the publisher's files on names their origin and passes on the reuse conditions Logius sets under article 6(3) of the Wet hergebruik van overheidsinformatie, https://standaarden.overheid.nl/hergebruik/wettelijk-kader. They are given word for word in Source.toml and datasets/bwb/PROVENANCE.md.
+
+source.json, Dataset.toml, README.md and this notice name the four works by their titles. That text is the publisher's.
+
+These licences don't cover the names, marks and logos of Checkable Law or Steddle.

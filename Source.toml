@@ -1,0 +1,54 @@
+datasets = ["bwb"]
+
+[package]
+jurisdiction = "nl"
+language = "nl"
+register = "BWB"
+
+[rights]
+retain = "permitted"
+redistribute = "permitted"
+attribution = "unknown"
+
+[[rights.evidence]]
+statement = 'Ground for retain and redistribute: data.overheid.nl names Logius (Rijk) as data owner of the Basiswettenbestand, lists it under licence CC-0 (1.0) and says "Alle regelingen uit het basiswettenbestand zijn als open data beschikbaar in XML-formaat. Deze kunnen gedownload worden over HTTPS vanaf de repository. Daardoor is het mogelijk om een eigen kopie van het basiswettenbestand op te bouwen." It says each regulation also has "een manifest-bestand".'
+source = "https://data.overheid.nl/dataset/basis-wetten-bestand"
+checked_on = "2026-12-28"
+reviewed = false
+
+[[rights.evidence]]
+statement = 'Conditions on passing these files on, which each recipient passes on in turn: name their origin, the Basiswettenbestand of Logius (Rijk), served by https://repository.officiele-overheidspublicaties.nl/bwb/ and wetten.overheid.nl; and pass on the reuse conditions Logius sets for this collection under article 6(3) of the Wet hergebruik van overheidsinformatie, as read on 28 December 2026: "de gegevens niet zullen worden gebruikt voor heridentificatie van betrokkenen; de gegevens niet zullen worden gebruikt om pseudonimisering als bedoeld in artikel 4, vierde lid, van de Algemene verordening gegevensbescherming of andere waarborgen ter bescherming van persoonsgegevens teniet te doen; hergebruikers passende waarborgen instellen om te voldoen aan de vorige twee onderdelen, ook bij verdere verwerking van de gegevens; de vorige drie onderdelen zijn niet van toepassing indien de verwerking slechts plaatsvindt met het doel om onderzoek te verrichten naar anonimiserings- of beschermingstechnieken, mits de resultaten van dat onderzoek worden teruggekoppeld aan Logius Domein Publicaties; een inbreuk op deze voorwaarden wordt door de hergebruiker onverwijld gemeld aan Logius; indien een hergebruiker de gegevens doorgeeft aan een derde, vermeldt deze hergebruiker daarbij dat deze gegevens afkomstig zijn en stellen zij daarbij ook de in dit lid bepaalde voorwaarden voor verder hergebruik aan die derde."'
+source = "https://standaarden.overheid.nl/hergebruik/wettelijk-kader"
+checked_on = "2026-12-28"
+reviewed = false
+
+[reader]
+article_looks_like = ["9a", "9:9a"]
+
+[reader.edition]
+format = "bwb_toestand"
+root = "toestand"
+work = "@bwb-id"
+article = { element = "artikel", in = ["afdeling", "paragraaf", "titeldeel", "sub-paragraaf", "hoofdstuk"], number = ["kop/nr", "kop/label"] }
+paragraph = { element = "lid", in = ["artikel"], number = ["lidnr"] }
+path = "@bwb-ng-variabel-deel"
+status = { attribute = "@status", current = ["goed"], not_yet_in_force = ["nogniet"], repealed = ["vervallen"] }
+skip = ["terugwerkende-kracht-opmerkingen", "meta-data"]
+other = "any"
+
+[reader.second]
+article = { element = "artikel", number = ["nr", "label"] }
+paragraph = { element = "lid", number = ["lidnr"] }
+status = { attribute = "@status", current = ["goed"], not_yet_in_force = ["nogniet"], repealed = ["vervallen"] }
+skip = ["terugwerkende-kracht-opmerkingen", "meta-data"]
+no_law = ["kop", "meta-data", "intitule", "citeertitel", "bwb-inputbestand", "bwb-wijzigingen", "redactionele-correcties"]
+
+[reader.list]
+row = { element = "expression", in = ["work"] }
+work = "@label"
+edition = "@label"
+from = "metadata/datum_inwerkingtreding"
+until = "metadata/einddatum"
+file = "manifestation/item/@label"
+sha512 = "manifestation/metadata/hashcode"
+other = "any"

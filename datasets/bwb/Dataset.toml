@@ -1,0 +1,467 @@
+[package]
+name = "bwb"
+version = "0.6.0-trial.10"
+
+[[works]]
+work = "BWBR0005289"
+title = "Burgerlijk Wetboek Boek 6"
+coverage = { from = "2023-07-01", until = "2025-02-03" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0005289/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/manifest.xml"
+generated_at = "2026-12-25T06:03:44.8897422+01:00"
+retrieved = "2026-12-28"
+cursor = { generated_at = "2026-12-25T06:03:44.8897422+01:00", etag = '"6b2df931-b058"' }
+
+[[works.editions]]
+edition = "2023-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2023-07-01", until = "2023-12-31" }
+shown = { from = "2023-07-01" }
+registered_at = "2023-07-01T06:48:38+02:00"
+held = false
+
+[[works.editions]]
+edition = "2024-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-01-01", until = "2024-09-30" }
+shown = { from = "2024-01-01" }
+registered_at = "2024-01-01T07:46:24+01:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:15+00:00"
+verified = true
+manifest = "inputs/BWBR0005289/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005289/2024-01-01_0/xml/BWBR0005289_2024-01-01_0.xml"
+file = { path = "inputs/BWBR0005289/BWBR0005289_2024-01-01_0.xml", sha256 = "ccc8cf2d9fef3b8fb66c37cfea8d929a712cf292fb96a454176649f898d5d456" }
+
+[works.editions.file]
+path = "inputs/BWBR0005289/BWBR0005289_2024-01-01_0.xml"
+publisher_sha512 = "2f609de04511230a1b0f28b460ca23cc52d181adcdfd60e2ac2c7eac8f574d7d6a425e187d26089f937029de81ad6fcd9d5a94243671883580574ed7f95300c2"
+
+[[works.editions]]
+edition = "2024-10-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-10-01", until = "2025-02-03" }
+shown = { from = "2024-10-01" }
+registered_at = "2024-10-01T06:23:06+02:00"
+held = false
+
+[[works]]
+work = "BWBR0005290"
+title = "Burgerlijk Wetboek Boek 7"
+coverage = { from = "2020-04-01", until = "2026-06-30" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0005290/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/manifest.xml"
+generated_at = "2026-12-25T06:02:18.2010856+01:00"
+retrieved = "2026-12-28"
+cursor = { generated_at = "2026-12-25T06:02:18.2010856+01:00", etag = '"6b2df8da-1f137"' }
+
+[[works.editions]]
+edition = "2020-04-01_0"
+publication_status = "consolidation"
+in_force = { from = "2020-04-01", until = "2020-06-30" }
+shown = { from = "2020-04-01" }
+registered_at = "2020-04-01T07:42:01+02:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:19+00:00"
+verified = true
+manifest = "inputs/BWBR0005290/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2020-04-01_0/xml/BWBR0005290_2020-04-01_0.xml"
+file = { path = "inputs/BWBR0005290/BWBR0005290_2020-04-01_0.xml", sha256 = "7c9893f28b147891abcd5ce1a7596b8730eaaa71b9fa69883e1eaccb7a3d53d7" }
+
+[works.editions.file]
+path = "inputs/BWBR0005290/BWBR0005290_2020-04-01_0.xml"
+publisher_sha512 = "b634ffbb55d90b7a088219abba18ad31ff32bf00c57df83d275980461c28d1251c081224ab4c9566fb8a540c4314be2d53aded4d4975388dd65c8cc2e8d47ecc"
+
+[[works.editions]]
+edition = "2020-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2020-07-01", until = "2020-07-31" }
+shown = { from = "2020-07-01" }
+registered_at = "2020-07-01T08:21:14+02:00"
+held = false
+
+[[works.editions]]
+edition = "2020-08-01_0"
+publication_status = "consolidation"
+in_force = { from = "2020-08-01", until = "2020-08-31" }
+shown = { from = "2020-08-01" }
+registered_at = "2020-08-01T06:36:39+02:00"
+held = false
+
+[[works.editions]]
+edition = "2020-09-01_0"
+publication_status = "consolidation"
+in_force = { from = "2020-09-01", until = "2020-10-14" }
+shown = { from = "2020-09-01" }
+registered_at = "2020-09-01T06:29:02+02:00"
+held = false
+
+[[works.editions]]
+edition = "2020-10-15_0"
+publication_status = "consolidation"
+in_force = { from = "2020-10-15", until = "2020-12-31" }
+shown = { from = "2020-10-15" }
+registered_at = "2020-10-17T11:50:12+02:00"
+held = false
+
+[[works.editions]]
+edition = "2021-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2021-01-01", until = "2021-03-31" }
+shown = { from = "2021-01-01" }
+registered_at = "2021-01-01T10:15:36+01:00"
+held = false
+
+[[works.editions]]
+edition = "2021-04-01_0"
+publication_status = "consolidation"
+in_force = { from = "2021-04-01", until = "2021-04-30" }
+shown = { from = "2021-04-01" }
+registered_at = "2021-04-03T06:32:43+02:00"
+held = false
+
+[[works.editions]]
+edition = "2021-05-01_0"
+publication_status = "consolidation"
+in_force = { from = "2021-05-01", until = "2021-06-30" }
+shown = { from = "2021-05-01" }
+registered_at = "2021-05-01T07:00:22+02:00"
+held = false
+
+[[works.editions]]
+edition = "2021-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2021-07-01", until = "2021-12-31" }
+shown = { from = "2021-07-01" }
+registered_at = "2021-07-01T08:20:32+02:00"
+held = false
+
+[[works.editions]]
+edition = "2022-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-01-01", until = "2022-04-26" }
+shown = { from = "2022-01-01" }
+registered_at = "2022-01-01T08:43:06+01:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:20+00:00"
+verified = true
+manifest = "inputs/BWBR0005290/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2022-01-01_0/xml/BWBR0005290_2022-01-01_0.xml"
+file = { path = "inputs/BWBR0005290/BWBR0005290_2022-01-01_0.xml", sha256 = "bfcf588559fd311ea6238c4f5c04727b763c0212f8e73f1e12c9ada2eea1ba42" }
+
+[works.editions.file]
+path = "inputs/BWBR0005290/BWBR0005290_2022-01-01_0.xml"
+publisher_sha512 = "0a0fd50b77e4c1945e817ba553d38d5b11888dcb5e9756b902268b9e43d680ba4917e0677efc5a88db8a9652a4826122df653037ce9238cecf4ac70602ddec31"
+
+[[works.editions]]
+edition = "2022-04-27_0"
+publication_status = "consolidation"
+in_force = { from = "2022-04-27", until = "2022-06-30" }
+shown = { from = "2022-04-27" }
+registered_at = "2022-04-30T06:31:43+02:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:22+00:00"
+verified = true
+manifest = "inputs/BWBR0005290/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2022-04-27_0/xml/BWBR0005290_2022-04-27_0.xml"
+file = { path = "inputs/BWBR0005290/BWBR0005290_2022-04-27_0.xml", sha256 = "b6804df838b721ecec2209bfaafc2c73de66876214d4dbd11222f93f59c07a17" }
+
+[works.editions.file]
+path = "inputs/BWBR0005290/BWBR0005290_2022-04-27_0.xml"
+publisher_sha512 = "ca9dc1fa07dab50f09384e8782497450091af8333662ffd256cc1e900ae905497c541ac2296b90fffb61e8b11ae3f9f1985763298e182ea5016bfebffa1df015"
+
+[[works.editions]]
+edition = "2022-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-07-01", until = "2022-07-31" }
+shown = { from = "2022-07-01" }
+registered_at = "2022-07-01T07:44:56+02:00"
+held = false
+
+[[works.editions]]
+edition = "2022-08-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-08-01", until = "2022-08-01" }
+shown = { from = "2022-08-01" }
+registered_at = "2022-08-01T06:38:07+02:00"
+held = false
+
+[[works.editions]]
+edition = "2022-08-02_0"
+publication_status = "consolidation"
+in_force = { from = "2022-08-02", until = "2022-09-21" }
+shown = { from = "2022-08-02" }
+registered_at = "2022-08-02T06:14:56+02:00"
+held = false
+
+[[works.editions]]
+edition = "2022-09-22_0"
+publication_status = "consolidation"
+in_force = { from = "2022-09-22", until = "2022-09-30" }
+shown = { from = "2022-09-22" }
+registered_at = "2022-09-23T06:14:25+02:00"
+held = false
+
+[[works.editions]]
+edition = "2022-10-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-10-01", until = "2022-12-31" }
+shown = { from = "2022-10-01" }
+registered_at = "2022-10-01T06:43:38+02:00"
+held = false
+
+[[works.editions]]
+edition = "2023-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2023-01-01", until = "2023-02-17" }
+shown = { from = "2023-01-01" }
+registered_at = "2023-01-01T08:25:54+01:00"
+held = false
+
+[[works.editions]]
+edition = "2023-02-18_0"
+publication_status = "consolidation"
+in_force = { from = "2023-02-18", until = "2023-06-30" }
+shown = { from = "2023-02-18" }
+registered_at = "2023-02-22T06:32:25+01:00"
+held = false
+
+[[works.editions]]
+edition = "2023-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2023-07-01", until = "2023-12-31" }
+shown = { from = "2023-07-01" }
+registered_at = "2023-07-01T06:47:59+02:00"
+held = false
+
+[[works.editions]]
+edition = "2024-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-01-01", until = "2024-02-12" }
+shown = { from = "2024-01-01", until = "2024-02-12" }
+registered_at = "2024-01-01T07:46:20+01:00"
+held = false
+
+[[works.editions]]
+edition = "2024-02-13_0"
+publication_status = "consolidation"
+in_force = { from = "2024-02-13", until = "2024-04-30" }
+shown = { from = "2024-02-13" }
+registered_at = "2024-02-14T06:54:44+01:00"
+held = false
+
+[[works.editions]]
+edition = "2024-01-01_1"
+publication_status = "consolidation"
+in_force = { from = "2024-01-01", until = "2024-02-12" }
+shown = { from = "2024-02-13" }
+registered_at = "2024-02-14T06:54:44+01:00"
+held = false
+
+[[works.editions]]
+edition = "2024-05-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-05-01", until = "2024-06-30" }
+shown = { from = "2024-05-01" }
+registered_at = "2024-05-01T06:11:30+02:00"
+held = false
+
+[[works.editions]]
+edition = "2024-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-07-01", until = "2024-12-31" }
+shown = { from = "2024-07-01" }
+registered_at = "2024-07-01T06:47:12+02:00"
+held = false
+
+[[works.editions]]
+edition = "2025-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2025-01-01", until = "2025-02-11" }
+shown = { from = "2025-01-01" }
+registered_at = "2025-01-01T08:30:17+01:00"
+held = false
+
+[[works.editions]]
+edition = "2025-02-12_0"
+publication_status = "consolidation"
+in_force = { from = "2025-02-12", until = "2025-06-30" }
+shown = { from = "2025-02-12" }
+registered_at = "2025-02-15T06:15:26+01:00"
+held = false
+
+[[works.editions]]
+edition = "2025-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2025-07-01", until = "2025-07-17" }
+shown = { from = "2025-07-01" }
+registered_at = "2025-07-01T08:05:38+02:00"
+held = false
+
+[[works.editions]]
+edition = "2025-07-18_0"
+publication_status = "consolidation"
+in_force = { from = "2025-07-18", until = "2025-12-31" }
+shown = { from = "2025-07-18" }
+registered_at = "2025-07-22T08:46:12+02:00"
+held = false
+
+[[works.editions]]
+edition = "2026-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2026-01-01", until = "2026-06-30" }
+shown = { from = "2026-01-01", until = "2026-10-07" }
+registered_at = "2026-01-03T17:41:47+01:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:23+00:00"
+verified = true
+manifest = "inputs/BWBR0005290/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-01-01_0/xml/BWBR0005290_2026-01-01_0.xml"
+file = { path = "inputs/BWBR0005290/BWBR0005290_2026-01-01_0.xml", sha256 = "1d0e7e3c2657e432076d318d95f0e6aeb9ba84a3260ab17780a31921b29f6352" }
+
+[works.editions.file]
+path = "inputs/BWBR0005290/BWBR0005290_2026-01-01_0.xml"
+publisher_sha512 = "1ebbe969d1b0105198b140ad55a213d717c0301a2b7d684ddac95532ddb1495ac6a8e78cd1c6281684827235a648cdc378e07aa951285d0b97e45847beb380cf"
+
+[[works.editions]]
+edition = "2026-01-01_1"
+publication_status = "consolidation"
+in_force = { from = "2026-01-01", until = "2026-06-30" }
+shown = { from = "2026-10-08" }
+registered_at = "2026-10-14T04:27:04+02:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:27+00:00"
+verified = true
+manifest = "inputs/BWBR0005290/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005290/2026-01-01_1/xml/BWBR0005290_2026-01-01_1.xml"
+file = { path = "inputs/BWBR0005290/BWBR0005290_2026-01-01_1.xml", sha256 = "5f6c182798d08f5156f178bc5f2b74f8f0835c9bd945d0e8e6116917cf844066" }
+
+[works.editions.file]
+path = "inputs/BWBR0005290/BWBR0005290_2026-01-01_1.xml"
+publisher_sha512 = "6e826450951dbd4f7d310f6039726f8c3b370c6d471c132db09c062f36b65a5f427a2b01ba7f31e9e517363d28d048e858a2d545cacccc18ac324a71221135eb"
+
+[[works]]
+work = "BWBR0002565"
+title = "Overgangswet nieuw Burgerlijk Wetboek"
+coverage = { from = "2022-01-01", until = "2022-06-30" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0002565/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/manifest.xml"
+generated_at = "2026-12-09T04:18:15.8650198+01:00"
+retrieved = "2026-12-21"
+cursor = { generated_at = "2026-12-09T04:18:15.8650198+01:00", etag = '"6b18c879-9501"' }
+
+[[works.editions]]
+edition = "2022-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-01-01", until = "2022-04-26" }
+shown = { from = "2022-01-01" }
+registered_at = "2022-01-01T08:43:18+01:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:28+00:00"
+verified = true
+manifest = "inputs/BWBR0002565/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2022-01-01_0/xml/BWBR0002565_2022-01-01_0.xml"
+file = { path = "inputs/BWBR0002565/BWBR0002565_2022-01-01_0.xml", sha256 = "5031452b96d439e9b9abdd618779cf3613ee45057d986d923bc140a6271f5575" }
+
+[works.editions.file]
+path = "inputs/BWBR0002565/BWBR0002565_2022-01-01_0.xml"
+publisher_sha512 = "016d41a1de4e1787cf302ae41cac7e2219e50ffb2d5dc91c95d7b724ce6ae3312cae3447e69909b9c5bb1c00f6befef748d09ad5741386e13d2757488971c10f"
+
+[[works.editions]]
+edition = "2022-04-27_0"
+publication_status = "consolidation"
+in_force = { from = "2022-04-27", until = "2022-06-30" }
+shown = { from = "2022-04-27" }
+registered_at = "2022-04-30T06:31:37+02:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:29+00:00"
+verified = true
+manifest = "inputs/BWBR0002565/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2022-04-27_0/xml/BWBR0002565_2022-04-27_0.xml"
+file = { path = "inputs/BWBR0002565/BWBR0002565_2022-04-27_0.xml", sha256 = "172e83876004760c457056c410e9f6ea47916c82d7e5d903ba4ca31349f2aa43" }
+
+[works.editions.file]
+path = "inputs/BWBR0002565/BWBR0002565_2022-04-27_0.xml"
+publisher_sha512 = "35d655e6676c0c48677db9f4e0238f73855357c2121a5e8aab5e326cfbda6e3eba9c0418a68184108129ed8454bcbaba8b784fbcc5ec30d0792f3b853c149279"
+
+[[works]]
+work = "BWBR0005537"
+title = "Algemene wet bestuursrecht"
+coverage = { from = "2012-01-20", until = "2012-06-12" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0005537/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/manifest.xml"
+generated_at = "2026-12-28T05:55:26.2361603+01:00"
+retrieved = "2026-12-28"
+cursor = { generated_at = "2026-12-28T05:55:26.2361603+01:00", etag = '"6b31ebbe-29c7f"' }
+
+[[works.editions]]
+edition = "2012-01-20_0"
+publication_status = "consolidation"
+in_force = { from = "2012-01-20", until = "2012-06-12" }
+shown = { from = "2012-01-01", until = "2012-06-12" }
+registered_at = "2015-07-01T22:13:39+02:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:32+00:00"
+verified = true
+manifest = "inputs/BWBR0005537/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2012-01-20_0/xml/BWBR0005537_2012-01-20_0.xml"
+file = { path = "inputs/BWBR0005537/BWBR0005537_2012-01-20_0.xml", sha256 = "37e1a171d3815daa40a0100f8831fd633f7d3ee48b8eb883d9b61e96e2122a7c" }
+
+[works.editions.file]
+path = "inputs/BWBR0005537/BWBR0005537_2012-01-20_0.xml"
+publisher_sha512 = "1a01efdfb340ffdb200cc314a6cb73a858c2367db8006057b204c96162064c825d8fbd22470dbc1c76d6b6e1e7afdbbd00a7f6b499795ccd228c47dfbd7de4a5"
+
+[[works.editions]]
+edition = "2012-01-20_1"
+publication_status = "consolidation"
+in_force = { from = "2012-01-20", until = "2012-06-12" }
+shown = { from = "2012-06-13" }
+registered_at = "2015-07-01T22:13:44+02:00"
+held = true
+
+[[works.editions.observations]]
+observed_at = "2026-12-21T01:18:34+00:00"
+verified = true
+manifest = "inputs/BWBR0005537/manifest.xml"
+origin = "publisher"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0005537/2012-01-20_1/xml/BWBR0005537_2012-01-20_1.xml"
+file = { path = "inputs/BWBR0005537/BWBR0005537_2012-01-20_1.xml", sha256 = "07db21bda35bcd5d281b87da427aaa03582b2bbeb507e44bbaeed5b878965d07" }
+
+[works.editions.file]
+path = "inputs/BWBR0005537/BWBR0005537_2012-01-20_1.xml"
+publisher_sha512 = "bdfc2051dae133f63c52afd6282acf714571a3ed10e6d6ff827d323ebdb293b562750fbd52a9429710100e965138d1662fce80602cbd90c716698524fc5e90c8"
