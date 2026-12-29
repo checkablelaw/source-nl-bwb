@@ -2,7 +2,7 @@ Checkable Law Source for the Dutch Basiswettenbestand (source-nl-bwb)
 Copyright 2026 The Checkable Law contributors
 Maintained by Steddle Group B.V.
 
-This repository describes one dataset, datasets/bwb. It holds no program and no publisher file. Building it with source-core gives a package of 27 files: source.json, ten unit indexes under editions/, the fourteen publisher files under inputs/, inputs/retrieval.toml and inputs/PROVENANCE.md.
+This repository describes one dataset, datasets/bwb. It holds no program. Of the publisher's files it holds the four work manifests, in datasets/bwb/originals/, and none of the ten texts. Building it with source-core gives a package of 27 files: source.json, ten unit indexes under editions/, the fourteen publisher files under inputs/, inputs/retrieval.toml and inputs/PROVENANCE.md.
 
 .github/ and the runnable examples in README.md are under the Apache License 2.0, in LICENSE. The rest of the text in README.md is under Creative Commons Attribution 4.0 International (CC BY 4.0), in LICENSE-CC-BY-4.0.txt. To credit it, write "source-nl-bwb documentation, The Checkable Law contributors, CC BY 4.0", link to the page and to https://creativecommons.org/licenses/by/4.0/, and say whether you changed the text.
 

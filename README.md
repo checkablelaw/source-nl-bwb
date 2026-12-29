@@ -24,7 +24,8 @@ The index gives the place and status of every article and paragraph the reader f
 give the day an article took effect, headings or references, and it isn't stated as complete. So for an
 article it doesn't list, the answer is `not_indexed` and never that the article is absent.
 
-The publisher's files aren't in this repository. `datasets/bwb/retrieval.toml` gives each one's URL at
+This repository holds the four work manifests, in `datasets/bwb/originals/`, and none of the ten texts.
+`datasets/bwb/retrieval.toml` gives the URL of all fourteen files at
 repository.officiele-overheidspublicaties.nl, the time it was downloaded and its SHA-256; each
 work manifest gives the SHA-512 of every edition it lists.
 
@@ -39,13 +40,13 @@ check source test
 check source build <empty-folder>
 ```
 
-Restore downloads the fourteen files from the publisher and checks each SHA-256 before it places
-any in `datasets/bwb/originals/`, which Git ignores.
+Restore downloads the ten texts from the publisher and checks each SHA-256 before it places any in
+`datasets/bwb/originals/`. Git ignores them there.
 
-The publisher writes a work manifest again whenever its information about that work changes. Its
-SHA-256 then differs from the one recorded here and restore refuses it, until the manifest is
-retrieved and recorded again. `check source restore --from-package <folder>` restores from an
-earlier build of the same commit instead.
+The publisher writes a work manifest again whenever its information about that work changes, and we
+know no URL that keeps an earlier one. That's why the four manifests recorded here are in Git. If the
+publisher changes a text, restore refuses it. `check source restore --from-package <folder>`
+restores from an earlier build of the same commit instead.
 
 `datasets/bwb/tests/cases.toml` holds the expected answers. A found case names the text by its byte range and
 the SHA-256 of those bytes, so the file quotes no law.

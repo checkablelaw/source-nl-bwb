@@ -1,3 +1,4 @@
 .amp/
 /package/
-/datasets/*/originals/
+/datasets/*/originals/*/*
+!/datasets/*/originals/*/manifest.xml
