@@ -1,4 +1,374 @@
 [[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2002-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2002-01-01_0/xml/BWBR0002565_2002-01-01_0.xml"
+retrieved_at = "2026-12-29T12:40:35Z"
+bytes = 504595
+sha256 = "f30a197ea1ba788b822956bf41114fbe78d1a10a6341610d74521484cd221f41"
+http_status = 200
+etag = '"6780fe27-7b313"'
+last_modified = "Fri, 10 Jan 2025 11:01:59 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2002-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2002-07-01_0/xml/BWBR0002565_2002-07-01_0.xml"
+retrieved_at = "2026-12-29T12:40:37Z"
+bytes = 506616
+sha256 = "e07017d34a2c69ebafc627bc761f961449feab22041900f862e1b3983bda0d9f"
+http_status = 200
+etag = '"6780fe27-7baf8"'
+last_modified = "Fri, 10 Jan 2025 11:01:59 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2003-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2003-01-01_0/xml/BWBR0002565_2003-01-01_0.xml"
+retrieved_at = "2026-12-29T12:40:39Z"
+bytes = 571694
+sha256 = "0f26ac747aa25da3d855d63a9e766d80a655ee1be07356b70e8c66d68e6c0ebb"
+http_status = 200
+etag = '"6780ff8b-8b92e"'
+last_modified = "Fri, 10 Jan 2025 11:07:55 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2003-05-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2003-05-01_0/xml/BWBR0002565_2003-05-01_0.xml"
+retrieved_at = "2026-12-29T12:40:42Z"
+bytes = 573260
+sha256 = "169e109d157f5cbdb8ee7e5437c29919476d3d63a8cd7fe237e0475ad5ccef39"
+http_status = 200
+etag = '"6780fe28-8bf4c"'
+last_modified = "Fri, 10 Jan 2025 11:02:00 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2003-08-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2003-08-01_0/xml/BWBR0002565_2003-08-01_0.xml"
+retrieved_at = "2026-12-29T12:40:44Z"
+bytes = 607201
+sha256 = "67e8409554dbbbb66d3338a418af11a3ba79bb5a9b1016b7655c314275b97a3e"
+http_status = 200
+etag = '"6780ffce-943e1"'
+last_modified = "Fri, 10 Jan 2025 11:09:02 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2003-09-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2003-09-01_0/xml/BWBR0002565_2003-09-01_0.xml"
+retrieved_at = "2026-12-29T12:40:46Z"
+bytes = 616736
+sha256 = "0c1597314a5756395b6e8331bcb87d0277d2d5c1ddcd3a4fa004e0dd010fcfde"
+http_status = 200
+etag = '"6780ffcf-96920"'
+last_modified = "Fri, 10 Jan 2025 11:09:03 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2004-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2004-01-01_0/xml/BWBR0002565_2004-01-01_0.xml"
+retrieved_at = "2026-12-29T12:40:48Z"
+bytes = 620977
+sha256 = "fbd402fddba4a1fc97df550e01ac7982219ea43a4ae3d2d02aefb909b9db21b1"
+http_status = 200
+etag = '"6780fe23-979b1"'
+last_modified = "Fri, 10 Jan 2025 11:01:55 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2004-02-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2004-02-01_0/xml/BWBR0002565_2004-02-01_0.xml"
+retrieved_at = "2026-12-29T12:40:51Z"
+bytes = 622393
+sha256 = "903bfe15215a3b1cc63c9212d6d155277aecc885a63129ad7bfdd9d7949bdb16"
+http_status = 200
+etag = '"6780fe22-97f39"'
+last_modified = "Fri, 10 Jan 2025 11:01:54 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2005-04-27_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2005-04-27_0/xml/BWBR0002565_2005-04-27_0.xml"
+retrieved_at = "2026-12-29T12:40:53Z"
+bytes = 622880
+sha256 = "4a5021402baa0ba4b662479a6875da0e11fc369e5da219c30added6cea21dfac"
+http_status = 200
+etag = '"6780fe1d-98120"'
+last_modified = "Fri, 10 Jan 2025 11:01:49 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2005-05-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2005-05-01_0/xml/BWBR0002565_2005-05-01_0.xml"
+retrieved_at = "2026-12-29T12:40:55Z"
+bytes = 625789
+sha256 = "fe9c83419786adbf7c6e622bd08bc9c4e5970bd113f652c06d3e466bcea9c7ac"
+http_status = 200
+etag = '"6780ff8d-98c7d"'
+last_modified = "Fri, 10 Jan 2025 11:07:57 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2005-07-27_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2005-07-27_0/xml/BWBR0002565_2005-07-27_0.xml"
+retrieved_at = "2026-12-29T12:40:57Z"
+bytes = 626073
+sha256 = "1fb41dcda99405b4298895f21d2c6841ca86ad078f908073a1d71c9435ac560d"
+http_status = 200
+etag = '"6780fe1e-98d99"'
+last_modified = "Fri, 10 Jan 2025 11:01:50 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2005-09-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2005-09-01_0/xml/BWBR0002565_2005-09-01_0.xml"
+retrieved_at = "2026-12-29T12:40:59Z"
+bytes = 625917
+sha256 = "2ead5931b03f80a4ab75c95ea2d187cc44dcbc4f253d3a2b265ee8c3d5472ebc"
+http_status = 200
+etag = '"6780fe21-98cfd"'
+last_modified = "Fri, 10 Jan 2025 11:01:53 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2006-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2006-01-01_0/xml/BWBR0002565_2006-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:02Z"
+bytes = 634335
+sha256 = "018f43a0e7223f70cbcdcac99fde6d0e4953163bf86763721469463b2ebdf058"
+http_status = 200
+etag = '"6780fe1e-9addf"'
+last_modified = "Fri, 10 Jan 2025 11:01:50 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2006-12-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2006-12-01_0/xml/BWBR0002565_2006-12-01_0.xml"
+retrieved_at = "2026-12-29T12:41:04Z"
+bytes = 636687
+sha256 = "2d5c6eb5d75a0e163f33dc4c96f21725918a9f2a81a419a43af50d5e2c235d44"
+http_status = 200
+etag = '"6780fdfc-9b70f"'
+last_modified = "Fri, 10 Jan 2025 11:01:16 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2007-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2007-01-01_0/xml/BWBR0002565_2007-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:06Z"
+bytes = 639820
+sha256 = "4d2928359efbdfad5901cbf16ec5368ea18d8171471fb70a505d80d11409d9c1"
+http_status = 200
+etag = '"6780fe20-9c34c"'
+last_modified = "Fri, 10 Jan 2025 11:01:52 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2007-02-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2007-02-01_0/xml/BWBR0002565_2007-02-01_0.xml"
+retrieved_at = "2026-12-29T12:41:08Z"
+bytes = 643885
+sha256 = "1da4b0bc18c403337fefcf375fd3c8eedca9530f09f23055d4b539a3fa60b153"
+http_status = 200
+etag = '"6780fe20-9d32d"'
+last_modified = "Fri, 10 Jan 2025 11:01:52 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2008-04-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2008-04-01_0/xml/BWBR0002565_2008-04-01_0.xml"
+retrieved_at = "2026-12-29T12:41:10Z"
+bytes = 644288
+sha256 = "1878cfac4cbb0cca8871b28eb0d8be9a92c551a1e3c15b49ea5f31d7c5ea5ef8"
+http_status = 200
+etag = '"6780ffcd-9d4c0"'
+last_modified = "Fri, 10 Jan 2025 11:09:01 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2010-05-27_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2010-05-27_0/xml/BWBR0002565_2010-05-27_0.xml"
+retrieved_at = "2026-12-29T12:41:13Z"
+bytes = 651327
+sha256 = "5315f2721258e93d18d4f949f1f1fb22c721dbcf14882dee38cfe74923ff4a3a"
+http_status = 200
+etag = '"6780ffcd-9f03f"'
+last_modified = "Fri, 10 Jan 2025 11:09:01 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2010-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2010-07-01_0/xml/BWBR0002565_2010-07-01_0.xml"
+retrieved_at = "2026-12-29T12:41:15Z"
+bytes = 651120
+sha256 = "d7625ab09e3f7fed2a662afceaa571000c3786f8642c13640da80d1766b4dc36"
+http_status = 200
+etag = '"6780fe1f-9ef70"'
+last_modified = "Fri, 10 Jan 2025 11:01:51 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2011-02-23_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2011-02-23_0/xml/BWBR0002565_2011-02-23_0.xml"
+retrieved_at = "2026-12-29T12:41:17Z"
+bytes = 653218
+sha256 = "845a01f70ca6e9ac35debc9cb0f70d4e985586f8b06952933d1a5146f7ac23ed"
+http_status = 200
+etag = '"6780fdfd-9f7a2"'
+last_modified = "Fri, 10 Jan 2025 11:01:17 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2011-05-25_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2011-05-25_0/xml/BWBR0002565_2011-05-25_0.xml"
+retrieved_at = "2026-12-29T12:41:19Z"
+bytes = 656821
+sha256 = "d5ce6cdb162a92a8bf873238e832cb90d8ccf40e7126e032c234e140b8fc7d2a"
+http_status = 200
+etag = '"6780fe21-a05b5"'
+last_modified = "Fri, 10 Jan 2025 11:01:53 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2012-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2012-01-01_0/xml/BWBR0002565_2012-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:21Z"
+bytes = 664971
+sha256 = "f1b01ada9c5a10bb4f6ef7c51818665269bc5e5fe789e6b632b1a3e9e4b199b2"
+http_status = 200
+etag = '"6780fe20-a258b"'
+last_modified = "Fri, 10 Jan 2025 11:01:52 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2013-03-16_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2013-03-16_0/xml/BWBR0002565_2013-03-16_0.xml"
+retrieved_at = "2026-12-29T12:41:24Z"
+bytes = 667306
+sha256 = "f853c09573274bb803af45f1900136150e98298ebe1a3dba915f303ac9cdfe94"
+http_status = 200
+etag = '"678111b0-a2eaa"'
+last_modified = "Fri, 10 Jan 2025 12:25:20 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2014-06-13_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2014-06-13_0/xml/BWBR0002565_2014-06-13_0.xml"
+retrieved_at = "2026-12-29T12:41:26Z"
+bytes = 671797
+sha256 = "74195e0bb9ee35188500acdff5a51e7213f11806c56ba0929024249736917bd0"
+http_status = 200
+etag = '"6780fdfa-a4035"'
+last_modified = "Fri, 10 Jan 2025 11:01:14 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2014-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2014-07-01_0/xml/BWBR0002565_2014-07-01_0.xml"
+retrieved_at = "2026-12-29T12:41:28Z"
+bytes = 673345
+sha256 = "698a982d73d60719157aff623af2e39ab4729e2b7b1a1d9344111732aabad453"
+http_status = 200
+etag = '"6780fdfa-a4641"'
+last_modified = "Fri, 10 Jan 2025 11:01:14 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2015-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2015-01-01_0/xml/BWBR0002565_2015-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:31Z"
+bytes = 679701
+sha256 = "4eb999e8dfea3b7721e4cc46ff95a376cbfaf4116e77074b80969f31094bf885"
+http_status = 200
+etag = '"6780fdfc-a5f15"'
+last_modified = "Fri, 10 Jan 2025 11:01:16 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2016-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2016-07-01_0/xml/BWBR0002565_2016-07-01_0.xml"
+retrieved_at = "2026-12-29T12:41:33Z"
+bytes = 683054
+sha256 = "2515337e193d34e54dd09ec0569421cc138822c629c4228c1e3266e12cc1d7e5"
+http_status = 200
+etag = '"6780fd9b-a6c2e"'
+last_modified = "Fri, 10 Jan 2025 10:59:39 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2016-07-14_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2016-07-14_0/xml/BWBR0002565_2016-07-14_0.xml"
+retrieved_at = "2026-12-29T12:41:35Z"
+bytes = 685160
+sha256 = "9291971a4d94a96376aeb6d6e2a83ce8d16748f779e3eb0c139bae4ebafffcf7"
+http_status = 200
+etag = '"6780fd99-a7468"'
+last_modified = "Fri, 10 Jan 2025 10:59:37 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2017-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2017-01-01_0/xml/BWBR0002565_2017-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:37Z"
+bytes = 687553
+sha256 = "916e2f36b2004469a15eb55a47c2c544f7ef07e396d0525c66ab5f59a08e4e03"
+http_status = 200
+etag = '"6780ffd4-a7dc1"'
+last_modified = "Fri, 10 Jan 2025 11:09:08 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2017-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2017-07-01_0/xml/BWBR0002565_2017-07-01_0.xml"
+retrieved_at = "2026-12-29T12:41:39Z"
+bytes = 690547
+sha256 = "83b1944336c50f6108cf8af3fe52942713ded38f13d178773af3dc3791d3dbf2"
+http_status = 200
+etag = '"6780fd9a-a8973"'
+last_modified = "Fri, 10 Jan 2025 10:59:38 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2018-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2018-01-01_0/xml/BWBR0002565_2018-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:42Z"
+bytes = 696512
+sha256 = "537658f4ebbb123e5aa14e8404c90f192f3136597e282bcd1ebe38e6a6f07032"
+http_status = 200
+etag = '"6780fdfa-aa0c0"'
+last_modified = "Fri, 10 Jan 2025 11:01:14 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2018-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2018-07-01_0/xml/BWBR0002565_2018-07-01_0.xml"
+retrieved_at = "2026-12-29T12:41:44Z"
+bytes = 696260
+sha256 = "76c53230f18c56966e1c73e9f3041f0191afc8b951d0e8495fcaafbaa474a431"
+http_status = 200
+etag = '"6780ffd5-a9fc4"'
+last_modified = "Fri, 10 Jan 2025 11:09:09 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2019-01-29_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2019-01-29_0/xml/BWBR0002565_2019-01-29_0.xml"
+retrieved_at = "2026-12-29T12:41:46Z"
+bytes = 691025
+sha256 = "0376f86dbfa2aa1aaf5c460f1767d0e14b71c152a2c84a62de137a32b1efbdfc"
+http_status = 200
+etag = '"6780fdf9-a8b51"'
+last_modified = "Fri, 10 Jan 2025 11:01:13 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2019-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2019-07-01_0/xml/BWBR0002565_2019-07-01_0.xml"
+retrieved_at = "2026-12-29T12:41:48Z"
+bytes = 693500
+sha256 = "897e413d13e36a36451056da3dede6f1d13c2af02c8f0bcab01e7bd41c6a1f5e"
+http_status = 200
+etag = '"6780fdfb-a94fc"'
+last_modified = "Fri, 10 Jan 2025 11:01:15 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2020-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2020-01-01_0/xml/BWBR0002565_2020-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:53Z"
+bytes = 696796
+sha256 = "30ccbba7278f6524bff3a30dbcd1e041ae8e130feb46f6a1c29699bc06a7f0e6"
+http_status = 200
+etag = '"6780fd99-aa1dc"'
+last_modified = "Fri, 10 Jan 2025 10:59:37 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2021-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2021-01-01_0/xml/BWBR0002565_2021-01-01_0.xml"
+retrieved_at = "2026-12-29T12:41:55Z"
+bytes = 698866
+sha256 = "1f37b68838f7c141d5671b392ea06bf1deb86ee19e6c2f56b701d70f5afeefa9"
+http_status = 200
+etag = '"6780fd9b-aa9f2"'
+last_modified = "Fri, 10 Jan 2025 10:59:39 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2021-05-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2021-05-01_0/xml/BWBR0002565_2021-05-01_0.xml"
+retrieved_at = "2026-12-29T12:41:57Z"
+bytes = 705666
+sha256 = "4d81c0a2b802d83cca6ac24ea068a8465f2e5e3a0a27c64be1910469bd489d52"
+http_status = 200
+etag = '"6780fdfd-ac482"'
+last_modified = "Fri, 10 Jan 2025 11:01:17 GMT"
+
+[[files]]
 path = "inputs/BWBR0002565/BWBR0002565_2022-01-01_0.xml"
 url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2022-01-01_0/xml/BWBR0002565_2022-01-01_0.xml"
 retrieved_at = "2026-12-21T01:18:28Z"
@@ -17,6 +387,156 @@ sha256 = "172e83876004760c457056c410e9f6ea47916c82d7e5d903ba4ca31349f2aa43"
 http_status = 200
 etag = '"6780ffc8-af226"'
 last_modified = "Fri, 10 Jan 2025 11:08:56 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2022-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2022-07-01_0/xml/BWBR0002565_2022-07-01_0.xml"
+retrieved_at = "2026-12-29T12:42:00Z"
+bytes = 721499
+sha256 = "825a5b31c8463cad884b0b3b32e67c68d065cbe2c21fec318b33c62c1c659655"
+http_status = 200
+etag = '"6780fdfc-b025b"'
+last_modified = "Fri, 10 Jan 2025 11:01:16 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2022-08-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2022-08-01_0/xml/BWBR0002565_2022-08-01_0.xml"
+retrieved_at = "2026-12-29T12:42:02Z"
+bytes = 722995
+sha256 = "8cd2a0d0166ea46c5c61cca2f8fa0f8683b72a35714982b486b4f9d4c7e59078"
+http_status = 200
+etag = '"6780ffd1-b0833"'
+last_modified = "Fri, 10 Jan 2025 11:09:05 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2023-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2023-01-01_0/xml/BWBR0002565_2023-01-01_0.xml"
+retrieved_at = "2026-12-29T12:42:04Z"
+bytes = 725772
+sha256 = "620895965b41d5fdce8ccab6a613817abbc3743991c0d3a401818c993e2b4d43"
+http_status = 200
+etag = '"6780ffd2-b130c"'
+last_modified = "Fri, 10 Jan 2025 11:09:06 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2023-06-25_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2023-06-25_0/xml/BWBR0002565_2023-06-25_0.xml"
+retrieved_at = "2026-12-29T12:42:06Z"
+bytes = 726314
+sha256 = "327ec2e8e634214b2310b3c16d6a9a6ad8917ba4a0a0fffe35b626c7bc3a56c9"
+http_status = 200
+etag = '"6780ffd2-b152a"'
+last_modified = "Fri, 10 Jan 2025 11:09:06 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2023-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2023-07-01_0/xml/BWBR0002565_2023-07-01_0.xml"
+retrieved_at = "2026-12-29T12:42:08Z"
+bytes = 725440
+sha256 = "1b81df304faa450ab5cd1c9c4e2ec12f36111f0c78a32485d95379d1e2ad7259"
+http_status = 200
+etag = '"6780ffd3-b11c0"'
+last_modified = "Fri, 10 Jan 2025 11:09:07 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2024-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2024-01-01_0/xml/BWBR0002565_2024-01-01_0.xml"
+retrieved_at = "2026-12-29T12:42:11Z"
+bytes = 729287
+sha256 = "57aba4384a8692db80cef7ea5f07db5de797a175a4c3a08c81b8e66f1ffbf036"
+http_status = 200
+etag = '"6780ffd4-b20c7"'
+last_modified = "Fri, 10 Jan 2025 11:09:08 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2024-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2024-07-01_0/xml/BWBR0002565_2024-07-01_0.xml"
+retrieved_at = "2026-12-29T12:42:13Z"
+bytes = 731444
+sha256 = "19083fc880cb29b70cdbbd760058115454abae5124aacb5573562d8c6c1858ad"
+http_status = 200
+etag = '"6780ffd3-b2934"'
+last_modified = "Fri, 10 Jan 2025 11:09:07 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2025-06-28_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2025-06-28_0/xml/BWBR0002565_2025-06-28_0.xml"
+retrieved_at = "2026-12-29T12:42:15Z"
+bytes = 734742
+sha256 = "766eaf2e2d76bb7ac7e8eb471e4923191e5b2f3ba8e515615ccdf9c76a1db2b5"
+http_status = 200
+etag = '"685f73e4-b3616"'
+last_modified = "Sat, 28 Jun 2025 04:47:32 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2025-07-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2025-07-01_0/xml/BWBR0002565_2025-07-01_0.xml"
+retrieved_at = "2026-12-29T12:42:22Z"
+bytes = 738916
+sha256 = "7cefeb0eda6e81952703531694c8788108f209c68e7471180a99a714929bdae9"
+http_status = 200
+etag = '"6951fbbf-b4664"'
+last_modified = "Mon, 29 Dec 2025 03:55:43 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2026-01-01_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2026-01-01_0/xml/BWBR0002565_2026-01-01_0.xml"
+retrieved_at = "2026-12-29T12:42:24Z"
+bytes = 739272
+sha256 = "7b80291e4517ef191406a8dbc32e30732d09af1c8e77dc418766f39b1b681705"
+http_status = 200
+etag = '"6ae84b9d-b47c8"'
+last_modified = "Mon, 02 Nov 2026 08:36:45 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2026-01-01_1.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2026-01-01_1/xml/BWBR0002565_2026-01-01_1.xml"
+retrieved_at = "2026-12-29T12:42:26Z"
+bytes = 745896
+sha256 = "8b0c54511d00fbf5dca4e27f3a3b96dd99f8d5976c125487b964ae67d228e2c7"
+http_status = 200
+etag = '"6ae84b98-b61a8"'
+last_modified = "Mon, 02 Nov 2026 08:36:40 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2026-06-04_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2026-06-04_0/xml/BWBR0002565_2026-06-04_0.xml"
+retrieved_at = "2026-12-29T12:42:29Z"
+bytes = 739162
+sha256 = "8edd77601f3d37b533d80b6cede14c3e9ac2d4717782d7dea575a31fece3a238"
+http_status = 200
+etag = '"6a239eb7-b475a"'
+last_modified = "Sat, 06 Jun 2026 04:14:47 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2026-06-04_1.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2026-06-04_1/xml/BWBR0002565_2026-06-04_1.xml"
+retrieved_at = "2026-12-29T12:42:31Z"
+bytes = 745868
+sha256 = "01d1cc62d7a5ff68e4681386a91e1280ab09ca7cbbdbb4110602bacd4b7079d1"
+http_status = 200
+etag = '"6ae84ba9-b618c"'
+last_modified = "Mon, 02 Nov 2026 08:36:57 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2026-10-08_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2026-10-08_0/xml/BWBR0002565_2026-10-08_0.xml"
+retrieved_at = "2026-12-29T12:42:33Z"
+bytes = 759819
+sha256 = "3531f98f417ecd30b890cc78d8532e96d07a9f427991e510c11c56d04e0eb40e"
+http_status = 200
+etag = '"6ae84b89-b980b"'
+last_modified = "Mon, 02 Nov 2026 08:36:25 GMT"
+
+[[files]]
+path = "inputs/BWBR0002565/BWBR0002565_2026-12-09_0.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002565/2026-12-09_0/xml/BWBR0002565_2026-12-09_0.xml"
+retrieved_at = "2026-12-29T12:42:35Z"
+bytes = 963292
+sha256 = "e3d35e13077c9605d277ac25e3e5a1db5c36fcbf6b8bcb5848a56a525c2177e4"
+http_status = 200
+etag = '"6b18c879-eb2dc"'
+last_modified = "Wed, 09 Dec 2026 03:18:17 GMT"
 
 [[files]]
 path = "inputs/BWBR0002565/manifest.xml"
