@@ -1,0 +1,378 @@
+[[cases]]
+title = "BWBR0001827 381, edition 2015-01-01_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2015-01-01"
+outcome = "found"
+edition = "2015-01-01_0"
+text_sha256 = "95de3d6feb522c0194794aa6bfdfd19d59e0cecea3923d8e686f02344eda4822"
+text_bytes = 1425
+start = 1545440
+end = 1546865
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2015-07-01_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2015-07-01"
+outcome = "found"
+edition = "2015-07-01_0"
+text_sha256 = "5aaec6d098e0920c09ca06428c37c7b8f99ce5bdcdd98da27b3356e81324ce0f"
+text_bytes = 1425
+start = 1543737
+end = 1545162
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2015-08-27_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2015-08-27"
+outcome = "found"
+edition = "2015-08-27_0"
+text_sha256 = "2e6dd273645ab3491f617f251659c5088ac32f7253c5bf51028acea1a639e1e1"
+text_bytes = 1425
+start = 1543639
+end = 1545064
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2016-01-01_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2016-01-01"
+outcome = "found"
+edition = "2016-01-01_0"
+text_sha256 = "5f91c9f0639e6046c1e83067676e3292769ffd6f9df49a10089595dd12c299bd"
+text_bytes = 1425
+start = 1544109
+end = 1545534
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2016-06-18_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2016-06-18"
+outcome = "found"
+edition = "2016-06-18_0"
+text_sha256 = "b66abf977b3fda8daa4a90d16815677d65864c4e9ad37172b482584ffc53e727"
+text_bytes = 1425
+start = 1544196
+end = 1545621
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 562b, edition 2016-07-01_0"
+work = "BWBR0001827"
+article = "562b"
+as_of = "2016-07-01"
+outcome = "found"
+edition = "2016-07-01_0"
+text_sha256 = "f9993d18bf2ca7756eac8b6c7521d5a9c1ba0a60705c2a28ffb6becb2df3fae4"
+text_bytes = 527
+start = 2505726
+end = 2506253
+status = "not_yet_in_force"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2017-01-01_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2017-01-01"
+as_known_on = "2017-03-31"
+outcome = "found"
+edition = "2017-01-01_0"
+text_sha256 = "35bfb97bd06c967cc5a92f37f911c473ea32b9e43e2936f0c6e785853483a5c7"
+text_bytes = 1425
+start = 1544211
+end = 1545636
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2017-02-10_0"
+work = "BWBR0001827"
+article = "381"
+as_of = "2017-02-10"
+as_known_on = "2017-03-31"
+outcome = "found"
+edition = "2017-02-10_0"
+text_sha256 = "ba2c2a100fcb461e512f13840f2c57db0b74bf7b0521e5c3601964c81bd2a78d"
+text_bytes = 1425
+start = 1549748
+end = 1551173
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2017-02-10_1"
+work = "BWBR0001827"
+article = "381"
+as_of = "2017-02-10"
+outcome = "found"
+edition = "2017-02-10_1"
+text_sha256 = "96725fdd72a12fe256a2b7e9a8c6813e2b842fa6b4d599e67ebd6e1be681ffe4"
+text_bytes = 1425
+start = 1551035
+end = 1552460
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001827 381, edition 2017-01-01_1"
+work = "BWBR0001827"
+article = "381"
+as_of = "2017-01-01"
+outcome = "found"
+edition = "2017-01-01_1"
+text_sha256 = "66cf37cfa176fa659f216f1be252125ce3dcc923b014f31c9fca2939143aec7d"
+text_bytes = 1425
+start = 1547364
+end = 1548789
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2023-07-01_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2023-07-01"
+outcome = "found"
+edition = "2023-07-01_0"
+text_sha256 = "b53ff00d7404e68557bbed46322104b95d2a2ce7b42e12d37e96e838b62138c0"
+text_bytes = 1470
+start = 582280
+end = 583750
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2023-11-15_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2023-11-15"
+outcome = "found"
+edition = "2023-11-15_0"
+text_sha256 = "ab19a48675d7b59cf472e9aba31b93241259942d30bb33c007cff9416f00815f"
+text_bytes = 1470
+start = 582421
+end = 583891
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2024-01-01_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2024-01-01"
+outcome = "found"
+edition = "2024-01-01_0"
+text_sha256 = "051a8ddc42285ee9f9c379325cbe7fad3b05061164e88096bdb5565fb7c38219"
+text_bytes = 1470
+start = 583015
+end = 584485
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2024-07-01_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2024-07-01"
+outcome = "found"
+edition = "2024-07-01_0"
+text_sha256 = "f8d21054782c8c1db8795a756764d3cda8dec03c7ea65274babeb5759edfe2f0"
+text_bytes = 1470
+start = 581437
+end = 582907
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2024-07-10_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2024-07-10"
+outcome = "found"
+edition = "2024-07-10_0"
+text_sha256 = "a560d7ca01dc8808be1cdc1ca976605cc95e093bfcd23fa7590d28d0ae9264c8"
+text_bytes = 1470
+start = 581536
+end = 583006
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2025-01-01_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2025-01-01"
+outcome = "found"
+edition = "2025-01-01_0"
+text_sha256 = "24f7138b273edf058801153fb098f84adb4bc209cc207fedb18466cbb66b5ae4"
+text_bytes = 1470
+start = 581635
+end = 583105
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2025-11-19_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2025-11-19"
+outcome = "found"
+edition = "2025-11-19_0"
+text_sha256 = "d8e32977388cae29fbc30065536f6105a7aae507e1c8662bdf89401b063e8b5d"
+text_bytes = 1470
+start = 579463
+end = 580933
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2026-03-25_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2026-03-25"
+outcome = "found"
+edition = "2026-03-25_0"
+text_sha256 = "e5a5c8500d34a5f6582ccb64a3cd6f168c62e65ade493ddfffd571380bfccb5e"
+text_bytes = 1470
+start = 579102
+end = 580572
+status = "repealed"
+
+[[cases]]
+title = "BWBR0001860 118, edition 2026-09-01_0"
+work = "BWBR0001860"
+article = "118"
+as_of = "2026-09-01"
+outcome = "found"
+edition = "2026-09-01_0"
+text_sha256 = "62cabeffc8842e520d4b08092574d8fa63b9558f58d65a8188295fca2ae5204d"
+text_bytes = 1470
+start = 599746
+end = 601216
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002202 67, edition 2020-01-01_0"
+work = "BWBR0002202"
+article = "67"
+as_of = "2020-01-01"
+outcome = "found"
+edition = "2020-01-01_0"
+text_sha256 = "d48535301437db2e0161d7c6b6587c2a6717dc444c195847e9c9cf80b60f59e7"
+text_bytes = 1472
+start = 239239
+end = 240711
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002202 67, edition 2021-07-01_0"
+work = "BWBR0002202"
+article = "67"
+as_of = "2021-07-01"
+outcome = "found"
+edition = "2021-07-01_0"
+text_sha256 = "975674c8b05f75d3e8d02d7e76cfe0f9300391f5732725e39a673c6f24d49520"
+text_bytes = 1472
+start = 239228
+end = 240700
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002202 67, edition 2022-05-01_0"
+work = "BWBR0002202"
+article = "67"
+as_of = "2022-05-01"
+outcome = "found"
+edition = "2022-05-01_0"
+text_sha256 = "f043f6f7ec2ad32b34862daca2a667179695e67751f4bc84c86e25b9a8b7e8de"
+text_bytes = 1472
+start = 239072
+end = 240544
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002202 67, edition 2023-10-05_0"
+work = "BWBR0002202"
+article = "67"
+as_of = "2023-10-05"
+outcome = "found"
+edition = "2023-10-05_0"
+text_sha256 = "40535d90a7fbf027bf6b1ea77de8fe3e6520cde7695e430b590cfaa664497f83"
+text_bytes = 1472
+start = 239132
+end = 240604
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002202 67, edition 2025-01-01_0"
+work = "BWBR0002202"
+article = "67"
+as_of = "2025-01-01"
+outcome = "found"
+edition = "2025-01-01_0"
+text_sha256 = "ad8236bf02219de355c738a6158b124009de83431f0b5222ba9b63cdaf301f2e"
+text_bytes = 1472
+start = 242339
+end = 243811
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002202 67, edition 2025-07-05_0"
+work = "BWBR0002202"
+article = "67"
+as_of = "2025-07-05"
+outcome = "found"
+edition = "2025-07-05_0"
+text_sha256 = "7422cb1f065ce8564ef9836debbf9362af1336ea5ec61acc3d07ec302d90e93b"
+text_bytes = 1472
+start = 239046
+end = 240518
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002267 3, edition 2022-01-01_0"
+work = "BWBR0002267"
+article = "3"
+as_of = "2022-01-01"
+outcome = "found"
+edition = "2022-01-01_0"
+text_sha256 = "1ddad59bf560912ff7d57cce80ce8567b1498a2660eb0bc687faf3eda805a330"
+text_bytes = 1419
+start = 15733
+end = 17152
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002267 3, edition 2024-01-01_0"
+work = "BWBR0002267"
+article = "3"
+as_of = "2024-01-01"
+outcome = "found"
+edition = "2024-01-01_0"
+text_sha256 = "cfacde62cb3fdc36de97216a50f48637f9c6354aeb5b8c9674a477bf83c59e86"
+text_bytes = 1419
+start = 15677
+end = 17096
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002267 3, edition 2026-07-01_0"
+work = "BWBR0002267"
+article = "3"
+as_of = "2026-07-01"
+outcome = "found"
+edition = "2026-07-01_0"
+text_sha256 = "dcc65ebfe2fd3f0c4497b51e3a09aff876b1894f882667ae44d0530869fee71b"
+text_bytes = 1419
+start = 15512
+end = 16931
+status = "repealed"
+
+[[cases]]
+title = "BWBR0002410 8, edition 2021-07-01_0"
+work = "BWBR0002410"
+article = "8"
+as_of = "2021-07-01"
+outcome = "found"
+edition = "2021-07-01_0"
+text_sha256 = "e13ba80239e937d7f8511d3f2c6f67fc17152469b07294dfb57b02ab2eef1fd7"
+text_bytes = 1027
+start = 26133
+end = 27160
+status = "current"

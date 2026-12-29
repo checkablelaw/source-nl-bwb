@@ -1,0 +1,910 @@
+[package]
+name = "bwb-0006"
+version = "0.7.0-trial.2"
+
+[[works]]
+work = "BWBR0001827"
+title = "Wetboek van Burgerlijke Rechtsvordering"
+coverage = { from = "2015-01-01", until = "2017-02-28" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0001827/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001827/manifest.xml"
+generated_at = "2026-12-24T04:21:56.6637382+01:00"
+retrieved = "2026-12-29"
+
+[[works.editions]]
+edition = "2015-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2015-01-01", until = "2015-06-30" }
+shown = { from = "2015-01-01" }
+registered_at = "2015-07-01T17:45:02+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2015-01-01_0.xml"
+publisher_sha512 = "1683c46b9339f8cfcb8a719e208df42383d30aeedb9e888056a3ca6131c2cfbaad79290d1fd4f063e733ee9db946584d3b8b839c1f3e9dfe681ec10d861a5d0e"
+
+[[works.editions]]
+edition = "2015-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2015-07-01", until = "2015-08-26" }
+shown = { from = "2015-07-01" }
+registered_at = "2015-07-01T17:45:15+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2015-07-01_0.xml"
+publisher_sha512 = "ef2e769390f9a3f99b8f640e0b0de2ba5d77e3f61c5dc7add94936deb44634662b456c90c11e40bbc17d156bd47b152f7f6191bad9d653bf4919111d179497cb"
+
+[[works.editions]]
+edition = "2015-08-27_0"
+publication_status = "consolidation"
+in_force = { from = "2015-08-27", until = "2015-12-31" }
+shown = { from = "2015-08-27" }
+registered_at = "2015-08-27T07:57:10+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2015-08-27_0.xml"
+publisher_sha512 = "d34545dd60d7e076ed1d0203baa22daf254d4cec9a5642155723142ae43bf4bcc76a82cccc7196df4ce21be2f355201214f319266bc1d669a8dc89ad5690f6ce"
+
+[[works.editions]]
+edition = "2016-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2016-01-01", until = "2016-06-17" }
+shown = { from = "2016-01-01" }
+registered_at = "2016-01-01T07:42:58+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2016-01-01_0.xml"
+publisher_sha512 = "70ac44573e88d234f4777bcc66154c8a637f26796c489431f1922199ba7cf0d69cd40d2766002e41d70f63ef6e1e1c9cd3f91c6aa5b964c804b0ce268ba84087"
+
+[[works.editions]]
+edition = "2016-06-18_0"
+publication_status = "consolidation"
+in_force = { from = "2016-06-18", until = "2016-06-30" }
+shown = { from = "2016-06-18" }
+registered_at = "2016-06-18T06:17:23+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2016-06-18_0.xml"
+publisher_sha512 = "53adf230cae66e76dee124f1adbc51190f3c467e5a32fa6d222397344e74a18eb7b0159bfd490e538354bcbf97d1e2286870dc881b5459e42d051cbcae67dd8f"
+
+[[works.editions]]
+edition = "2016-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2016-07-01", until = "2016-12-31" }
+shown = { from = "2016-07-01" }
+registered_at = "2016-07-01T06:55:18+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2016-07-01_0.xml"
+publisher_sha512 = "6d19f25ab847ccac5ebca2ee493972533d7cd45332c9bdc357ba24238c708a7a745f9e87600b69690d419c416ee0865cf412983cc483362ae7fe43ba7a30ec84"
+
+[[works.editions]]
+edition = "2017-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2017-01-01", until = "2017-02-09" }
+shown = { from = "2017-01-01", until = "2017-03-31" }
+registered_at = "2017-01-01T08:33:02+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2017-01-01_0.xml"
+publisher_sha512 = "fc774646d0099586c02cdbfa2ccefc819bf47c00daadbec0f31c88c39783ad946e7cd6f367453e0a9b75cd3816bbac72031fcab178ba4420b19a31deda4e6c00"
+
+[[works.editions]]
+edition = "2017-02-10_0"
+publication_status = "consolidation"
+in_force = { from = "2017-02-10", until = "2017-02-28" }
+shown = { from = "2017-02-10", until = "2017-03-31" }
+registered_at = "2017-02-11T06:19:23+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2017-02-10_0.xml"
+publisher_sha512 = "09c5f0a3974905c2e99a2ed0980c344772ad6280a2a0b6565e479c1013a6dc82e4d4d861adc007447ecc9d6fd10031cc04c9c7aefd78af25c09856f77c59d7de"
+
+[[works.editions]]
+edition = "2017-02-10_1"
+publication_status = "consolidation"
+in_force = { from = "2017-02-10", until = "2017-02-28" }
+shown = { from = "2017-04-01" }
+registered_at = "2017-04-01T06:25:42+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2017-02-10_1.xml"
+publisher_sha512 = "68a5aff05e6e76a20b3d184ab4416d512e528bbedc624c8b04fcca7157379ea97a50b66064aa34d3e5a583e0030c15e7a5509f5b5b83337dca0f2518464af636"
+
+[[works.editions]]
+edition = "2017-01-01_1"
+publication_status = "consolidation"
+in_force = { from = "2017-01-01", until = "2017-02-09" }
+shown = { from = "2017-04-01" }
+registered_at = "2017-04-01T06:25:41+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001827/BWBR0001827_2017-01-01_1.xml"
+publisher_sha512 = "026167354d69d005e146ca30885cd9ecd1edceb7dd46a61440bcd2caa5d9faf6a8fe43fc843532b692070abaeceeddfe07edf849110271e7c44c76020fd53a39"
+
+[[works]]
+work = "BWBR0001860"
+title = "Faillissementswet"
+coverage = { from = "2023-07-01", until = "2026-12-25" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0001860/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001860/manifest.xml"
+generated_at = "2026-12-25T06:00:17.9616854+01:00"
+retrieved = "2026-12-29"
+
+[[works.editions]]
+edition = "2023-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2023-07-01", until = "2023-11-14" }
+shown = { from = "2023-07-01" }
+registered_at = "2023-07-01T06:47:57+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2023-07-01_0.xml"
+publisher_sha512 = "de144e398900ba95ac290b41631130f3439e2c417313d2c66c5fca7c5a16e589b43474b6adb1a6e990de6f6f4ce95e8d22fa01ed197665feedf58c197c70ff62"
+
+[[works.editions]]
+edition = "2023-11-15_0"
+publication_status = "consolidation"
+in_force = { from = "2023-11-15", until = "2023-12-31" }
+shown = { from = "2023-11-15" }
+registered_at = "2023-11-15T06:19:50+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2023-11-15_0.xml"
+publisher_sha512 = "867fb6e436aeee26c45e2593d1b8b46265f53abee0c810aea1f2219af9b5fbf96357195d4fd78523734c330a7bb64343a044a0718e3f695adc8f4d22c1b15502"
+
+[[works.editions]]
+edition = "2024-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-01-01", until = "2024-06-30" }
+shown = { from = "2024-01-01" }
+registered_at = "2024-01-01T07:48:40+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2024-01-01_0.xml"
+publisher_sha512 = "afb2413de48f6769ecbcf4161117671dfe29765cab24d1a2d0bfd011d0bd8fdba5b2b06d5a823c25f121f83cd2767054f972e4119ac51d0a59a98e365d245e68"
+
+[[works.editions]]
+edition = "2024-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-07-01", until = "2024-07-09" }
+shown = { from = "2024-07-01" }
+registered_at = "2024-07-01T06:47:35+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2024-07-01_0.xml"
+publisher_sha512 = "eb27a4ba734cf3c90ffb3772ffcb4692bbde8dfec1bc761cbbc1d78c53c58779f9ca472be25955a865fd7165b7f66b1195342b97609e094dc7fbc40a94e6ebd5"
+
+[[works.editions]]
+edition = "2024-07-10_0"
+publication_status = "consolidation"
+in_force = { from = "2024-07-10", until = "2024-12-31" }
+shown = { from = "2024-07-10" }
+registered_at = "2024-07-10T06:38:55+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2024-07-10_0.xml"
+publisher_sha512 = "1f645306c62606ab212e8183badf39b1a60b87d84e08bdca5a0a56cc91fc87fe6d3192d2ffc3eea259a1cd24afe71b3c13893027ffd73f0b51d9561917ecb061"
+
+[[works.editions]]
+edition = "2025-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2025-01-01", until = "2025-11-18" }
+shown = { from = "2025-01-01" }
+registered_at = "2025-01-01T08:30:54+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2025-01-01_0.xml"
+publisher_sha512 = "25bbfbcabcd2df9655154f1d0ce676ee835e0a5fbd182ce6ab539d29b656cc5c18f53a0b9b756240de36134c10501c836b72914e7402e6406aea6f38bfb30db0"
+
+[[works.editions]]
+edition = "2025-11-19_0"
+publication_status = "consolidation"
+in_force = { from = "2025-11-19", until = "2026-03-24" }
+shown = { from = "2025-11-19" }
+registered_at = "2025-11-22T04:27:22+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2025-11-19_0.xml"
+publisher_sha512 = "01cd5f465a640266fa9bfe88436e6fd48497627a9e30b3f5f235a2b3b0aa729dbb66e510d5822e3cbe024aff6477ac60b5771cdbe1401a3fb92cb5a41dd62a7e"
+
+[[works.editions]]
+edition = "2026-03-25_0"
+publication_status = "consolidation"
+in_force = { from = "2026-03-25", until = "2026-08-31" }
+shown = { from = "2026-03-25" }
+registered_at = "2026-03-28T04:53:21+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2026-03-25_0.xml"
+publisher_sha512 = "62ed563e0e6b89067b1502580450953b40e5488ec2fb2eb266448ca67fd184b2c6e4573ec27650e69c23f89c54ae06da2c6145fc48e3b24f473260aeb54d2b34"
+
+[[works.editions]]
+edition = "2026-09-01_0"
+publication_status = "consolidation"
+in_force = { from = "2026-09-01", until = "9999-12-31" }
+shown = { from = "2026-09-01" }
+registered_at = "2026-09-01T04:26:21+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0001860/BWBR0001860_2026-09-01_0.xml"
+publisher_sha512 = "bdd07f9282bfa28b8b0269d2c77aad91d3762b26f7dd23f52da6c199c3f60c0272025c674e0b14d9fca49f63c9862363e9b0f84d0b7ef67588d716a2aaae9dd0"
+
+[[works]]
+work = "BWBR0002202"
+title = "Gezondheidswet"
+coverage = { from = "1998-01-01", until = "2026-12-24" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0002202/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002202/manifest.xml"
+generated_at = "2026-12-24T04:22:11.5094417+01:00"
+retrieved = "2026-12-29"
+
+[[works.editions]]
+edition = "1998-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "1998-01-01", until = "2006-03-07" }
+shown = { from = "1998-01-01" }
+registered_at = "2015-07-01T18:06:13+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-03-08_0"
+publication_status = "consolidation"
+in_force = { from = "2006-03-08", until = "2006-07-31" }
+shown = { from = "2006-03-08" }
+registered_at = "2015-07-01T18:06:13+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-08-01_0"
+publication_status = "consolidation"
+in_force = { from = "2006-08-01", until = "2006-11-16" }
+shown = { from = "2006-08-01" }
+registered_at = "2015-07-01T18:06:14+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-11-17_0"
+publication_status = "consolidation"
+in_force = { from = "2006-11-17", until = "2008-12-16" }
+shown = { from = "2006-11-17" }
+registered_at = "2015-07-01T18:06:15+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-12-17_0"
+publication_status = "consolidation"
+in_force = { from = "2008-12-17", until = "2009-06-30" }
+shown = { from = "2008-12-17" }
+registered_at = "2015-07-01T18:06:15+02:00"
+held = false
+
+[[works.editions]]
+edition = "2009-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2009-07-01", until = "2010-05-28" }
+shown = { from = "2009-07-01" }
+registered_at = "2015-07-01T18:06:16+02:00"
+held = false
+
+[[works.editions]]
+edition = "2010-05-29_0"
+publication_status = "consolidation"
+in_force = { from = "2010-05-29", until = "2010-10-09" }
+shown = { from = "2010-05-29" }
+registered_at = "2015-07-01T18:06:17+02:00"
+held = false
+
+[[works.editions]]
+edition = "2010-10-10_0"
+publication_status = "consolidation"
+in_force = { from = "2010-10-10", until = "2011-10-09" }
+shown = { from = "2010-10-10", until = "2012-07-27" }
+registered_at = "2015-07-01T18:06:17+02:00"
+held = false
+
+[[works.editions]]
+edition = "2011-10-10_0"
+publication_status = "consolidation"
+in_force = { from = "2011-10-10", until = "2011-12-31" }
+shown = { from = "2011-10-10", until = "2012-07-27" }
+registered_at = "2015-07-01T18:06:18+02:00"
+held = false
+
+[[works.editions]]
+edition = "2012-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2012-01-01", until = "2012-07-27" }
+shown = { from = "2012-01-01", until = "2012-07-27" }
+registered_at = "2015-07-01T18:06:19+02:00"
+held = false
+
+[[works.editions]]
+edition = "2012-07-28_0"
+publication_status = "consolidation"
+in_force = { from = "2012-07-28", until = "2012-10-09" }
+shown = { from = "2012-07-28" }
+registered_at = "2015-07-01T18:06:21+02:00"
+held = false
+
+[[works.editions]]
+edition = "2010-10-10_1"
+publication_status = "consolidation"
+in_force = { from = "2010-10-10", until = "2011-10-09" }
+shown = { from = "2012-07-28" }
+registered_at = "2015-07-01T18:06:21+02:00"
+held = false
+
+[[works.editions]]
+edition = "2011-10-10_1"
+publication_status = "consolidation"
+in_force = { from = "2011-10-10", until = "2011-12-31" }
+shown = { from = "2012-07-28" }
+registered_at = "2015-07-01T18:06:22+02:00"
+held = false
+
+[[works.editions]]
+edition = "2012-01-01_1"
+publication_status = "consolidation"
+in_force = { from = "2012-01-01", until = "2012-07-27" }
+shown = { from = "2012-07-28" }
+registered_at = "2015-07-01T18:06:23+02:00"
+held = false
+
+[[works.editions]]
+edition = "2012-10-10_0"
+publication_status = "consolidation"
+in_force = { from = "2012-10-10", until = "2014-02-14" }
+shown = { from = "2012-10-10" }
+registered_at = "2015-07-01T18:06:23+02:00"
+held = false
+
+[[works.editions]]
+edition = "2014-02-15_0"
+publication_status = "consolidation"
+in_force = { from = "2014-02-15", until = "2018-07-31" }
+shown = { from = "2014-02-15" }
+registered_at = "2015-07-01T18:06:24+02:00"
+held = false
+
+[[works.editions]]
+edition = "2018-08-01_0"
+publication_status = "consolidation"
+in_force = { from = "2018-08-01", until = "2019-01-31" }
+shown = { from = "2018-08-01" }
+registered_at = "2018-08-01T08:15:08+02:00"
+held = false
+
+[[works.editions]]
+edition = "2019-02-01_0"
+publication_status = "consolidation"
+in_force = { from = "2019-02-01", until = "2019-12-31" }
+shown = { from = "2019-02-01" }
+registered_at = "2019-02-05T06:22:06+01:00"
+held = false
+
+[[works.editions]]
+edition = "2020-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2020-01-01", until = "2021-06-30" }
+shown = { from = "2020-01-01" }
+registered_at = "2020-01-01T09:00:22+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002202/BWBR0002202_2020-01-01_0.xml"
+publisher_sha512 = "fe1c77646f2a7a773bab7d0abf300f26bdd1801802dad54ea00cf484184f9694d960ba6a743b8b36bf9bf03512262174f69431685f5a940f4df8036731d141dd"
+
+[[works.editions]]
+edition = "2021-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2021-07-01", until = "2022-04-30" }
+shown = { from = "2021-07-01" }
+registered_at = "2021-07-01T08:20:49+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002202/BWBR0002202_2021-07-01_0.xml"
+publisher_sha512 = "45457be6888191229a8230073defb7f21344c1bbe0319ebed8a882dfe01c9ce974b283514c581a346314781c104547eb84a83157bbcbfc1e64a2d7064c287c11"
+
+[[works.editions]]
+edition = "2022-05-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-05-01", until = "2023-10-04" }
+shown = { from = "2022-05-01" }
+registered_at = "2022-05-01T06:22:36+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002202/BWBR0002202_2022-05-01_0.xml"
+publisher_sha512 = "6d90b85ac79b275bd48e6a936f90d936e2b42ef63e5b2a930580cb38be17db98d821ae561bc9af1b3ae33a584985c93106dd79673a85fefeb136ea5e219cbbd7"
+
+[[works.editions]]
+edition = "2023-10-05_0"
+publication_status = "consolidation"
+in_force = { from = "2023-10-05", until = "2024-12-31" }
+shown = { from = "2023-10-05" }
+registered_at = "2023-10-07T06:28:52+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002202/BWBR0002202_2023-10-05_0.xml"
+publisher_sha512 = "99c75fa63ce9e9e9c399f8f92beb2303ee006c8d5cbf2a59da949aa3f19ccecd90edb7ab63aa58d32fde7d9af3b78f0a6e3402558cb6c46f71e2d88310c8ee89"
+
+[[works.editions]]
+edition = "2025-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2025-01-01", until = "2025-07-04" }
+shown = { from = "2025-01-01" }
+registered_at = "2025-01-01T08:32:00+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002202/BWBR0002202_2025-01-01_0.xml"
+publisher_sha512 = "c1a09ab7fdf7fa254d14d1f457bd2f9a1db053854d5d4c15ed7eb8a197413579ce2009ffab715f801ce814556412576d8d68a5af539f835cbb3a94b8652dc4eb"
+
+[[works.editions]]
+edition = "2025-07-05_0"
+publication_status = "consolidation"
+in_force = { from = "2025-07-05", until = "9999-12-31" }
+shown = { from = "2025-07-05" }
+registered_at = "2025-07-08T06:55:43+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002202/BWBR0002202_2025-07-05_0.xml"
+publisher_sha512 = "6f2c6a7c45d501c2d101da40d015d3870eb9b1421b6d007fe8c8c063d1f0a492b4d2f880c4fea03aa813212e6997a73c4d23fdc17fb3100ec3c8232040ec6f8a"
+
+[[works]]
+work = "BWBR0002267"
+title = "Luchtvaartwet"
+coverage = { from = "2002-01-01", until = "2026-12-25" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0002267/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002267/manifest.xml"
+generated_at = "2026-12-25T06:00:22.8677338+01:00"
+retrieved = "2026-12-29"
+
+[[works.editions]]
+edition = "2002-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2002-01-01", until = "2002-06-30" }
+shown = { from = "2002-01-01" }
+registered_at = "2015-07-01T18:10:44+02:00"
+held = false
+
+[[works.editions]]
+edition = "2002-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2002-07-01", until = "2002-12-31" }
+shown = { from = "2002-07-01" }
+registered_at = "2015-07-01T18:10:46+02:00"
+held = false
+
+[[works.editions]]
+edition = "2003-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2003-01-01", until = "2003-02-19" }
+shown = { from = "2003-01-01" }
+registered_at = "2015-07-01T18:10:48+02:00"
+held = false
+
+[[works.editions]]
+edition = "2003-02-20_0"
+publication_status = "consolidation"
+in_force = { from = "2003-02-20", until = "2003-03-31" }
+shown = { from = "2003-02-20" }
+registered_at = "2015-07-01T18:10:50+02:00"
+held = false
+
+[[works.editions]]
+edition = "2003-04-01_0"
+publication_status = "consolidation"
+in_force = { from = "2003-04-01", until = "2004-03-31" }
+shown = { from = "2003-04-01" }
+registered_at = "2015-07-01T18:10:53+02:00"
+held = false
+
+[[works.editions]]
+edition = "2004-04-01_0"
+publication_status = "consolidation"
+in_force = { from = "2004-04-01", until = "2004-06-30" }
+shown = { from = "2004-04-01" }
+registered_at = "2015-07-01T18:10:56+02:00"
+held = false
+
+[[works.editions]]
+edition = "2004-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2004-07-01", until = "2004-12-31" }
+shown = { from = "2004-07-01" }
+registered_at = "2015-07-01T18:10:58+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2005-01-01", until = "2005-02-03" }
+shown = { from = "2005-01-01" }
+registered_at = "2015-07-01T18:11:00+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-02-04_0"
+publication_status = "consolidation"
+in_force = { from = "2005-02-04", until = "2005-03-14" }
+shown = { from = "2005-02-04" }
+registered_at = "2015-07-01T18:11:02+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-03-15_0"
+publication_status = "consolidation"
+in_force = { from = "2005-03-15", until = "2005-03-15" }
+shown = { from = "2005-03-15" }
+registered_at = "2015-07-01T18:11:03+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-03-16_0"
+publication_status = "consolidation"
+in_force = { from = "2005-03-16", until = "2005-06-30" }
+shown = { from = "2005-03-16" }
+registered_at = "2015-07-01T18:11:05+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2005-07-01", until = "2005-11-01" }
+shown = { from = "2005-07-01" }
+registered_at = "2015-07-01T18:11:07+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-11-02_0"
+publication_status = "consolidation"
+in_force = { from = "2005-11-02", until = "2006-01-31" }
+shown = { from = "2005-11-02" }
+registered_at = "2015-07-01T18:11:09+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-02-01_0"
+publication_status = "consolidation"
+in_force = { from = "2006-02-01", until = "2006-03-07" }
+shown = { from = "2006-02-01" }
+registered_at = "2015-07-01T18:11:11+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-03-08_0"
+publication_status = "consolidation"
+in_force = { from = "2006-03-08", until = "2006-07-18" }
+shown = { from = "2006-03-08" }
+registered_at = "2015-07-01T18:11:12+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-07-19_0"
+publication_status = "consolidation"
+in_force = { from = "2006-07-19", until = "2006-08-01" }
+shown = { from = "2006-07-19" }
+registered_at = "2015-07-01T18:11:14+02:00"
+held = false
+
+[[works.editions]]
+edition = "2006-08-02_0"
+publication_status = "consolidation"
+in_force = { from = "2006-08-02", until = "2007-06-30" }
+shown = { from = "2006-08-02" }
+registered_at = "2015-07-01T18:11:16+02:00"
+held = false
+
+[[works.editions]]
+edition = "2007-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2007-07-01", until = "2007-07-17" }
+shown = { from = "2007-07-01" }
+registered_at = "2015-07-01T18:11:17+02:00"
+held = false
+
+[[works.editions]]
+edition = "2007-07-18_0"
+publication_status = "consolidation"
+in_force = { from = "2007-07-18", until = "2007-12-31" }
+shown = { from = "2007-07-18" }
+registered_at = "2015-07-01T18:11:19+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2008-01-01", until = "2008-03-25" }
+shown = { from = "2008-01-01" }
+registered_at = "2015-07-01T18:11:21+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-03-26_0"
+publication_status = "consolidation"
+in_force = { from = "2008-03-26", until = "2008-06-10" }
+shown = { from = "2008-03-26" }
+registered_at = "2015-07-01T18:11:23+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-06-11_0"
+publication_status = "consolidation"
+in_force = { from = "2008-06-11", until = "2008-06-30" }
+shown = { from = "2008-06-11" }
+registered_at = "2015-07-01T18:11:25+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2008-07-01", until = "2008-07-10" }
+shown = { from = "2008-07-01" }
+registered_at = "2015-07-01T18:11:26+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-07-11_0"
+publication_status = "consolidation"
+in_force = { from = "2008-07-11", until = "2008-07-18" }
+shown = { from = "2008-07-11", until = "2008-12-29" }
+registered_at = "2015-07-01T18:11:28+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-07-19_0"
+publication_status = "consolidation"
+in_force = { from = "2008-07-19", until = "2008-09-23" }
+shown = { from = "2008-07-19", until = "2008-12-29" }
+registered_at = "2015-07-01T18:11:30+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-09-24_0"
+publication_status = "consolidation"
+in_force = { from = "2008-09-24", until = "2008-12-23" }
+shown = { from = "2008-09-24", until = "2008-12-29" }
+registered_at = "2015-07-01T18:11:32+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-12-24_0"
+publication_status = "consolidation"
+in_force = { from = "2008-12-24", until = "2008-12-29" }
+shown = { from = "2008-12-24", until = "2008-12-29" }
+registered_at = "2015-07-01T18:11:33+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-12-30_0"
+publication_status = "consolidation"
+in_force = { from = "2008-12-30", until = "2009-03-31" }
+shown = { from = "2008-12-30" }
+registered_at = "2015-07-01T18:11:35+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-07-11_1"
+publication_status = "consolidation"
+in_force = { from = "2008-07-11", until = "2008-07-18" }
+shown = { from = "2008-12-30" }
+registered_at = "2015-07-01T18:11:37+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-07-19_1"
+publication_status = "consolidation"
+in_force = { from = "2008-07-19", until = "2008-09-23" }
+shown = { from = "2008-12-30" }
+registered_at = "2015-07-01T18:11:40+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-09-24_1"
+publication_status = "consolidation"
+in_force = { from = "2008-09-24", until = "2008-12-23" }
+shown = { from = "2008-12-30" }
+registered_at = "2015-07-01T18:11:43+02:00"
+held = false
+
+[[works.editions]]
+edition = "2008-12-24_1"
+publication_status = "consolidation"
+in_force = { from = "2008-12-24", until = "2008-12-29" }
+shown = { from = "2008-12-30" }
+registered_at = "2015-07-01T18:11:44+02:00"
+held = false
+
+[[works.editions]]
+edition = "2009-04-01_0"
+publication_status = "consolidation"
+in_force = { from = "2009-04-01", until = "2009-06-30" }
+shown = { from = "2009-04-01" }
+registered_at = "2015-07-01T18:11:45+02:00"
+held = false
+
+[[works.editions]]
+edition = "2009-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2009-07-01", until = "2009-10-31" }
+shown = { from = "2009-07-01" }
+registered_at = "2015-07-01T18:11:47+02:00"
+held = false
+
+[[works.editions]]
+edition = "2009-11-01_0"
+publication_status = "consolidation"
+in_force = { from = "2009-11-01", until = "2010-07-06" }
+shown = { from = "2009-11-01" }
+registered_at = "2015-07-01T18:11:48+02:00"
+held = false
+
+[[works.editions]]
+edition = "2010-07-07_0"
+publication_status = "consolidation"
+in_force = { from = "2010-07-07", until = "2010-09-30" }
+shown = { from = "2010-07-07" }
+registered_at = "2015-07-01T18:11:50+02:00"
+held = false
+
+[[works.editions]]
+edition = "2010-10-01_0"
+publication_status = "consolidation"
+in_force = { from = "2010-10-01", until = "2011-05-31" }
+shown = { from = "2010-10-01" }
+registered_at = "2015-07-01T18:11:51+02:00"
+held = false
+
+[[works.editions]]
+edition = "2011-06-01_0"
+publication_status = "consolidation"
+in_force = { from = "2011-06-01", until = "2013-03-31" }
+shown = { from = "2011-06-01" }
+registered_at = "2015-07-01T18:11:52+02:00"
+held = false
+
+[[works.editions]]
+edition = "2013-04-01_0"
+publication_status = "consolidation"
+in_force = { from = "2013-04-01", until = "2013-12-31" }
+shown = { from = "2013-04-01" }
+registered_at = "2015-07-01T18:11:53+02:00"
+held = false
+
+[[works.editions]]
+edition = "2014-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2014-01-01", until = "2018-06-30" }
+shown = { from = "2014-01-01" }
+registered_at = "2015-07-01T18:11:55+02:00"
+held = false
+
+[[works.editions]]
+edition = "2018-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2018-07-01", until = "2018-09-18" }
+shown = { from = "2018-07-01" }
+registered_at = "2018-07-01T06:56:08+02:00"
+held = false
+
+[[works.editions]]
+edition = "2018-09-19_0"
+publication_status = "consolidation"
+in_force = { from = "2018-09-19", until = "2021-12-31" }
+shown = { from = "2018-09-19" }
+registered_at = "2018-09-20T06:40:41+02:00"
+held = false
+
+[[works.editions]]
+edition = "2022-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2022-01-01", until = "2023-12-31" }
+shown = { from = "2022-01-01" }
+registered_at = "2022-01-01T08:42:46+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002267/BWBR0002267_2022-01-01_0.xml"
+publisher_sha512 = "800c48863ed175c3655288151a3861bf2327852e41990f0e9b8abaa05446138eb45b2a281f6c90c7919b25cc0592f6bec597bbbbf5d76fffb0b22e36d34371fc"
+
+[[works.editions]]
+edition = "2024-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "2024-01-01", until = "2026-06-30" }
+shown = { from = "2024-01-01" }
+registered_at = "2024-01-01T07:45:14+01:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002267/BWBR0002267_2024-01-01_0.xml"
+publisher_sha512 = "df7d532767ac523cda443cbcf1218175398dd6fac14d112b30eb8d93179474e55a1df456d80aab8e33f5383112b695e3ac413768d13c83de1492d6d090d22a61"
+
+[[works.editions]]
+edition = "2026-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2026-07-01", until = "9999-12-31" }
+shown = { from = "2026-07-01" }
+registered_at = "2026-07-01T05:56:27+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002267/BWBR0002267_2026-07-01_0.xml"
+publisher_sha512 = "a2758eac931f74510ce58efb6f8a3c2b64e85db87fad717970e9891c430b6642c8b1d220e2b4e5a7211b18f61b66a51802b721eed9b3b9cdcba9d0b4933feac8"
+
+[[works]]
+work = "BWBR0002410"
+title = "Havennoodwet"
+coverage = { from = "1998-01-01", until = "2026-08-14" }
+
+[works.publisher_manifest]
+path = "inputs/BWBR0002410/manifest.xml"
+url = "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002410/manifest.xml"
+generated_at = "2026-08-14T06:02:45.0583857+02:00"
+retrieved = "2026-12-29"
+
+[[works.editions]]
+edition = "1998-01-01_0"
+publication_status = "consolidation"
+in_force = { from = "1998-01-01", until = "2005-03-15" }
+shown = { from = "1998-01-01" }
+registered_at = "2015-07-01T18:20:15+02:00"
+held = false
+
+[[works.editions]]
+edition = "2005-03-16_0"
+publication_status = "consolidation"
+in_force = { from = "2005-03-16", until = "2009-06-30" }
+shown = { from = "2005-03-16" }
+registered_at = "2015-07-01T18:20:15+02:00"
+held = false
+
+[[works.editions]]
+edition = "2009-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2009-07-01", until = "2021-06-30" }
+shown = { from = "2009-07-01" }
+registered_at = "2015-07-01T18:20:15+02:00"
+held = false
+
+[[works.editions]]
+edition = "2021-07-01_0"
+publication_status = "consolidation"
+in_force = { from = "2021-07-01", until = "9999-12-31" }
+shown = { from = "2021-07-01" }
+registered_at = "2021-07-01T08:21:18+02:00"
+held = true
+
+[works.editions.file]
+path = "inputs/BWBR0002410/BWBR0002410_2021-07-01_0.xml"
+publisher_sha512 = "9e20b06d0c79fa9b33d0c8a34f8dadb807175e859eaf388c4213ac9eefbd7f025c180a5487225fcdb41467ce95667185acb6952b21878505e86c591b9f0de841"

@@ -1,0 +1,13 @@
+format = 1
+
+[[archives]]
+package = "datasets/bwb"
+url = "https://github.com/checkablelaw/source-nl-bwb/releases/download/v0.7.0-trial.2/check-input-nl-bwb-0.6.0-trial.11.tar.gz"
+bytes = 7148283
+sha256 = "a382359db9d44b3db7e1bde011dddc00e2e4805f8d786222801dce0d4b2742cf"
+
+[[archives]]
+package = "datasets/bwb-0006"
+url = "https://github.com/checkablelaw/source-nl-bwb/releases/download/v0.7.0-trial.2/nl-bwb-0006-0.7.0-trial.2.tar.gz"
+bytes = 7716862
+sha256 = "c358c1c46d2cf708c0e184daaf5894f398b3792f421452ef640f8b7933305c2d"

@@ -1,4 +1,4 @@
-datasets = ["bwb"]
+datasets = ["bwb", "bwb-0006"]
 
 [package]
 jurisdiction = "nl"
@@ -29,7 +29,7 @@ article_looks_like = ["9a", "9:9a"]
 format = "bwb_toestand"
 root = "toestand"
 work = "@bwb-id"
-article = { element = "artikel", in = ["afdeling", "paragraaf", "titeldeel", "sub-paragraaf", "hoofdstuk"], number = ["kop/nr", "kop/label"] }
+article = { element = "artikel", in = ["afdeling", "paragraaf", "titeldeel", "sub-paragraaf", "hoofdstuk", "boek", "deel", "regeling-tekst", "wettekst"], number = ["kop/nr", "kop/label"] }
 paragraph = { element = "lid", in = ["artikel"], number = ["lidnr"] }
 path = "@bwb-ng-variabel-deel"
 status = { attribute = "@status", current = ["goed"], not_yet_in_force = ["nogniet"], repealed = ["vervallen"] }
@@ -51,4 +51,5 @@ from = "metadata/datum_inwerkingtreding"
 until = "metadata/einddatum"
 file = "manifestation/item/@label"
 sha512 = "manifestation/metadata/hashcode"
+withdrawn = { at = "manifestation/item/@_deleted", yes = ["true"], no = ["false"] }
 other = "any"
